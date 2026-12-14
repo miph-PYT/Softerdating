@@ -13,6 +13,7 @@ lang: en            # en or da
 author: Philipp Mitterhofer
 image: /pictures/your-image.jpg   # optional: delete this line if there's no picture (1200x630 works best)
 image_alt: "Short description of the picture"
+share_image: /pictures/your-share-image.jpg   # optional: wide 1200x630 version for link previews; without it the image above is used
 ---
 
 Write the post here. Plain text works. A few formatting tricks:

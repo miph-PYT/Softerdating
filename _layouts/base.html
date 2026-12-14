@@ -22,8 +22,9 @@
 <meta property="og:description" content="{{ desc | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:site_name" content="Softer Dating">
-{%- if page.image %}
-<meta property="og:image" content="{{ page.image | absolute_url }}">
+{%- assign share_image = page.share_image | default: page.image %}
+{%- if share_image %}
+<meta property="og:image" content="{{ share_image | absolute_url }}">
 {%- endif %}
 <meta name="twitter:card" content="summary_large_image">
 {% feed_meta %}

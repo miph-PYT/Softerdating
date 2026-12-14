@@ -4,6 +4,7 @@ description: "Why \"Does s/he like me?\" keeps us guessing and insecure on dates
 lang: en
 author: Philipp Mitterhofer
 image: /pictures/does-she-like-me.jpg
+share_image: /pictures/does-she-like-me-share.jpg   # wide 1200x630 version for link previews
 image_alt: "Marble statue of a young couple leaning into each other, in purple light, with the words: A shitty question ...and a good alternative. Softer Dating"
 ---
 
