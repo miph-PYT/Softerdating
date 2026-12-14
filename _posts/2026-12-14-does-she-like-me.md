@@ -3,6 +3,8 @@ title: "Does s/he like me?"
 description: "Why \"Does s/he like me?\" keeps us guessing and insecure on dates, and the question I ask myself instead."
 lang: en
 author: Philipp Mitterhofer
+image: /pictures/does-she-like-me.jpg
+image_alt: "Marble statue of a young couple leaning into each other, in purple light, with the words: A shitty question ...and a good alternative. Softer Dating"
 ---
 
 In my head, she is perfect. She has gorgeous, almond-shaped eyes, her laughter is infectious, and she moves in the most elegant way. I am enchanted.
