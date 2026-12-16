@@ -40,6 +40,17 @@ const SITE = {
       image: "pictures/bastard ig post.png",
       bookingUrl: "https://billetto.dk/e/softer-dating-x-bastard-cafe-billetter-2040318"
     },
+    {
+      title: "Softer Dating x Bastard Café -25+",
+      date: "2027-02-10",            // YYYY-MM-DD
+      time: "19:00–22:00",
+      ageGroup: "Ages: 25+",        // English label
+      ageGroupDa: "Alder 25+",     // Danish label
+      venue: "Bastard Café Valby, Copenhagen",
+      venueDa: "Bastard Café Valby, København",
+      image: "pictures/bastard ig post.png",
+      bookingUrl: "https://billetto.dk/e/softer-dating-x-bastard-cafe-billetter-2117497"
+    },
  /* ====================copy this if you want another event=====================================
   {
       title: "Placeholder",

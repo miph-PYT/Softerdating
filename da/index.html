@@ -754,13 +754,19 @@ footer a:hover{ text-decoration:underline; }
     </div>`;
   }).join("");
 
+  // Copenhagen UTC offset for the event date (+01:00 winter, +02:00 summer)
+  const cphOffset = d => {
+    const m = new Date(d + "T12:00:00Z").toLocaleString("en-US", { timeZone:"Europe/Copenhagen", timeZoneName:"shortOffset" }).match(/GMT([+-]\d+)/);
+    const h = m ? parseInt(m[1], 10) : 1;
+    return (h < 0 ? "-" : "+") + String(Math.abs(h)).padStart(2, "0") + ":00";
+  };
   const schema = upcoming
     .filter(e => !isTBA(e.date) && !isTBA(e.venue))
     .map(e => ({
       "@context": "https://schema.org",
       "@type": "SocialEvent",
       "name": e.title,
-      "startDate": e.date + "T" + (isTBA(e.time) ? "19:00" : e.time.split("–")[0].trim()) + ":00+02:00",
+      "startDate": e.date + "T" + (isTBA(e.time) ? "19:00" : e.time.split("–")[0].trim()) + ":00" + cphOffset(e.date),
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "eventStatus": "https://schema.org/EventScheduled",
       "location": { "@type": "Place", "name": e.venueDa || e.venue,
