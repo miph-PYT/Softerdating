@@ -48,7 +48,7 @@ const SITE = {
       ageGroupDa: "Alder 25+",     // Danish label
       venue: "Bastard Café Valby, Copenhagen",
       venueDa: "Bastard Café Valby, København",
-      image: "pictures/bastard ig post.png",
+      image: "pictures/odd-match-bastard-feb.jpg",
       bookingUrl: "https://billetto.dk/e/softer-dating-x-bastard-cafe-billetter-2117497"
     },
  /* ====================copy this if you want another event=====================================
