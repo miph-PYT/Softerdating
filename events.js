@@ -59,7 +59,7 @@ const SITE = {
       ageGroupDa: "Alle aldre",      // Danish label
       venue: "House of Play, Copenhagen",
       venueDa: "House of Play, København",
-      image: "https://static1.squarespace.com/static/656a6e5be8245d4781988e32/662a15828718f943eb36e0e7/6b2118713d99726b49b7cac1/1797436714921/photo_2026-12-16+15.44.23.jpeg?format=1500w",
+      image: "pictures/sd-hop-valentines-feb.png",
       bookingUrl: "https://www.houseofplay.dk/special-events/softer-dating-x-house-of-play-valentines"
     },
  /* ====================copy this if you want another event=====================================
