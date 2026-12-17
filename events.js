@@ -51,6 +51,17 @@ const SITE = {
       image: "pictures/odd-match-bastard-feb.jpg",
       bookingUrl: "https://billetto.dk/e/softer-dating-x-bastard-cafe-billetter-2117497"
     },
+    {
+      title: "Softer Dating x House of Play - Valentines Special",
+      date: "2027-02-12",            // YYYY-MM-DD
+      time: "19:00–22:00",
+      ageGroup: "All ages",          // English label
+      ageGroupDa: "Alle aldre",      // Danish label
+      venue: "House of Play, Copenhagen",
+      venueDa: "House of Play, København",
+      image: "https://static1.squarespace.com/static/656a6e5be8245d4781988e32/662a15828718f943eb36e0e7/6b2118713d99726b49b7cac1/1797436714921/photo_2026-12-16+15.44.23.jpeg?format=1500w",
+      bookingUrl: "https://www.houseofplay.dk/special-events/softer-dating-x-house-of-play-valentines"
+    },
  /* ====================copy this if you want another event=====================================
   {
       title: "Placeholder",
