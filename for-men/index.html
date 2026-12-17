@@ -5,21 +5,68 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- ===================== SEO ===================== -->
-<title>Date as Yourself · Personal dating coaching for men · Copenhagen</title>
+<title>Dating coach for men in Copenhagen · Date as Yourself</title>
 <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
 <link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="theme-color" content="#F9F2F3">
-<meta name="description" content="Be confident. Don't be creepy. Now what? Personal dating coaching for men in Copenhagen and online with Philipp. Less performance, more connection. Start with a free 20-minute conversation.">
+<meta name="description" content="Dating coach for men in Copenhagen and online. Personal dating coaching with Philipp: less performance, more connection. Start with a free 20-minute conversation.">
 <link rel="canonical" href="https://www.softerdating.dk/for-men/">
+<link rel="alternate" hreflang="en" href="https://www.softerdating.dk/for-men/">
+<link rel="alternate" hreflang="da" href="https://www.softerdating.dk/da/for-maend/">
+<link rel="alternate" hreflang="x-default" href="https://www.softerdating.dk/for-men/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Date as Yourself · Personal dating coaching for men">
+<meta property="og:title" content="Date as Yourself · Dating coaching for men in Copenhagen">
 <meta property="og:description" content="Be confident. Don't be creepy. Now what? Less performance, more connection. Coaching with Philipp in Copenhagen or online.">
 <meta property="og:url" content="https://www.softerdating.dk/for-men/">
 <meta property="og:image" content="https://www.softerdating.dk/pictures/philipp-portrait.jpg">
 <meta property="og:site_name" content="Softer Dating">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="da_DK">
 <meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Date as Yourself",
+  "serviceType": "Dating coaching for men",
+  "url": "https://www.softerdating.dk/for-men/",
+  "description": "Personal dating coaching for men in Copenhagen and online, with Philipp Mitterhofer. In English, Danish or German.",
+  "inLanguage": "en",
+  "provider": {
+    "@type": "Person",
+    "name": "Philipp Mitterhofer",
+    "jobTitle": "Coach",
+    "url": "https://parts-work.dk",
+    "sameAs": [
+      "https://parts-work.dk",
+      "https://www.softerdating.dk/"
+    ]
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Copenhagen"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Free 20-minute conversation",
+      "price": "0",
+      "priceCurrency": "DKK",
+      "url": "https://cal.com/philippm/coaching20"
+    },
+    {
+      "@type": "Offer",
+      "name": "45-minute first session",
+      "price": "495",
+      "priceCurrency": "DKK",
+      "url": "https://cal.com/philippm/intro-session"
+    }
+  ]
+}
+</script>
 
 <!-- ===================== FONTS ===================== -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -79,7 +126,10 @@ nav{ position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--pet
 .nav-links a:hover{ color:var(--ink); }
 .nav-links a.current{ color:var(--rose-deep); font-weight:700; }
 .nav-links a.cta{ color:#fff; white-space:nowrap; }
-@media (max-width:680px){ .nav-links a:not(.cta){ display:none; } }
+.lang-switch{ font-size:0.85rem; letter-spacing:0.05em; }
+@media (max-width:680px){ .nav-links a:not(.cta):not(.lang-switch){ display:none; } }
+@media (max-width:420px){ .nav-links{ gap:12px; } .nav-links a.cta{ padding:10px 16px !important; } .cta-long{ display:none; } }
+.hero h1 .h1-eyebrow{ display:block; font-family:var(--body); font-size:0.78rem; line-height:1.4; font-style:normal; }
 @media (prefers-reduced-motion: reduce){ .logo-dot{ animation:none; } html{ scroll-behavior:auto; } }
 
 /* BUTTONS */
@@ -187,7 +237,8 @@ footer a:hover{ text-decoration:underline; }
       <a href="/#events">Events</a>
       <a href="/#faq">FAQ</a>
       <a class="current" href="/for-men/" aria-current="page">For men</a>
-      <a class="btn btn-primary cta" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener" style="padding:10px 22px;">Free 20-min call</a>
+      <a class="lang-switch" href="/da/for-maend/" hreflang="da" lang="da" title="Dansk version">DA</a>
+      <a class="btn btn-primary cta" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener" style="padding:10px 22px;">Free <span class="cta-long">20-min </span>call</a>
     </div>
   </div>
 </nav>
@@ -196,8 +247,7 @@ footer a:hover{ text-decoration:underline; }
 <header class="hero" id="top">
   <div class="wrap">
     <div class="hero-text">
-      <p class="eyebrow">Personal dating coaching for men</p>
-      <h1>Be confident.<br>Don't be creepy.<br><em>Now what?</em></h1>
+      <h1><span class="eyebrow h1-eyebrow">Personal dating coaching for men</span>Be confident.<br>Don't be creepy.<br><em>Now what?</em></h1>
       <p class="tagline">Less performance. More connection.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book a free 20-min conversation</a>
@@ -338,6 +388,7 @@ footer a:hover{ text-decoration:underline; }
       <a href="https://www.facebook.com/profile.php?id=61587041900164" target="_blank" rel="noopener">Facebook</a>
       <a href="mailto:hello@softerdating.dk">hello@softerdating.dk</a>
       <a href="https://parts-work.dk" target="_blank" rel="noopener">1:1 coaching with Philipp →</a>
+      <a href="/da/for-maend/" hreflang="da" lang="da">Dansk version</a>
     </div>
     <a class="btn btn-primary" href="/#events">Join the next evening</a>
     <p class="tiny">© <span id="year"></span> Softer Dating · With soft love, Philipp</p>
