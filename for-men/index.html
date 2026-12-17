@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===================== SEO ===================== -->
+<title>For men who want to date as themselves · Softer Dating · Copenhagen</title>
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#F9F2F3">
+<meta name="description" content="Be confident. Don't be creepy. Now what? Workshops and 1:1 parts-work coaching in Copenhagen for men who want to date as themselves, and become safer to be around.">
+<link rel="canonical" href="https://www.softerdating.dk/for-men/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="For men who want to date as themselves · Softer Dating">
+<meta property="og:description" content="Be confident. Don't be creepy. Now what? Workshops and 1:1 coaching with Philipp in Copenhagen.">
+<meta property="og:url" content="https://www.softerdating.dk/for-men/">
+<meta property="og:image" content="https://www.softerdating.dk/pictures/philipp-for-men.jpg">
+<meta property="og:site_name" content="Softer Dating">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- ===================== FONTS ===================== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+/* Same fonts and tokens as the homepage (index.html). Change colours there and here together. */
+@font-face{
+  font-family:'TAN Vivre Libre';
+  src:url('/fonts/TAN-VIVRE-LIBRE-Regular.otf') format('opentype');
+  font-weight:400; font-style:normal; font-display:swap;
+}
+:root{
+  --petal:   #F9F2F3;
+  --blush:   #F1E2E7;
+  --ink:     #43273B;
+  --ink-soft:#7A5F70;
+  --rose:    #C26A8D;
+  --rose-deep:#A84A72;
+  --peach:   #F2C5A6;
+  --lilac:   #CDB8DC;
+  --card:    #FFFFFF;
+  --radius:  26px;
+  --display: 'TAN Vivre Libre', 'Young Serif', Georgia, serif;
+  --body:    'Karla', 'Helvetica Neue', sans-serif;
+}
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+body{ font-family:var(--body); background:var(--petal); color:var(--ink); line-height:1.65; font-size:17px; -webkit-font-smoothing:antialiased; }
+h1,h2,h3{ font-family:var(--display); font-weight:400; line-height:1.15; }
+h1{ font-size:clamp(2.4rem, 6.5vw, 4.2rem); letter-spacing:-0.01em; }
+h2{ font-size:clamp(1.7rem, 4vw, 2.4rem); margin-bottom:0.6em; }
+h3{ font-size:1.25rem; margin-bottom:10px; }
+p{ color:var(--ink-soft); }
+a{ color:var(--rose-deep); }
+strong{ color:var(--ink); }
+.wrap{ max-width:1040px; margin:0 auto; padding:0 24px; }
+.narrow{ max-width:660px; }
+section{ padding:88px 0; }
+.eyebrow{ font-size:0.78rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--rose-deep); margin-bottom:14px; }
+
+/* NAV (same as homepage) */
+nav{ position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--petal) 88%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid color-mix(in srgb, var(--ink) 8%, transparent); }
+.nav-inner{ display:flex; align-items:center; justify-content:space-between; padding:14px 24px; max-width:1040px; margin:0 auto; }
+.logo{ font-family:var(--display); font-size:1.15rem; color:var(--ink); text-decoration:none; display:flex; align-items:center; gap:9px; }
+.logo-dot{ width:13px; height:13px; border-radius:50%; background:radial-gradient(circle at 35% 35%, var(--peach), var(--rose)); animation:breathe-dot 8s ease-in-out infinite; }
+@keyframes breathe-dot{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.25); } }
+.nav-links{ display:flex; gap:26px; align-items:center; }
+.nav-links a{ text-decoration:none; color:var(--ink-soft); font-weight:500; font-size:0.95rem; }
+.nav-links a:hover{ color:var(--ink); }
+.nav-links a.current{ color:var(--rose-deep); font-weight:700; }
+.nav-links a.cta{ color:#fff; }
+@media (max-width:680px){ .nav-links a:not(.cta){ display:none; } }
+.logo, .nav-links a.cta{ white-space:nowrap; }
+@media (prefers-reduced-motion: reduce){ .logo-dot{ animation:none; } html{ scroll-behavior:auto; } }
+
+/* BUTTONS (same as homepage) */
+.btn{ display:inline-block; text-decoration:none; font-weight:700; padding:14px 30px; border-radius:999px; font-size:1rem; transition:transform .25s ease; text-align:center; }
+.btn-primary{ background:var(--rose-deep); color:#fff; box-shadow:0 8px 24px color-mix(in srgb, var(--rose-deep) 30%, transparent); }
+.btn-primary:hover{ transform:translateY(-2px); }
+.btn-ghost{ color:var(--ink); border:1.5px solid color-mix(in srgb, var(--ink) 25%, transparent); }
+.btn-ghost:hover{ border-color:var(--ink); }
+.btn-peach{ background:var(--peach); color:var(--ink); }
+.btn-peach:hover{ transform:translateY(-2px); }
+.btn-line{ color:var(--peach); border:1.5px solid color-mix(in srgb, var(--peach) 60%, transparent); }
+.btn-line:hover{ border-color:var(--peach); }
+.btn:focus-visible, a:focus-visible{ outline:3px solid var(--lilac); outline-offset:3px; }
+.actions{ display:flex; gap:14px; flex-wrap:wrap; }
+
+/* HERO */
+.hero{ padding:100px 0 96px; }
+.hero h1 em{ font-style:italic; color:var(--rose-deep); }
+.hero .lede{ font-size:clamp(1.05rem, 2.4vw, 1.25rem); max-width:600px; margin:26px 0 36px; }
+
+/* CARDS & GRIDS */
+.card{ background:var(--card); border-radius:var(--radius); padding:32px 30px; box-shadow:0 10px 36px color-mix(in srgb, var(--ink) 6%, transparent); }
+.card.dark{ background:var(--ink); }
+.card.dark h3{ color:#fff; }
+.card.dark p{ color:#E9D9E2; }
+.grid-3{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:20px; margin-top:36px; }
+.grid-2{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px; margin-top:36px; }
+.grid-4{ display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:16px; margin-top:36px; }
+@media (max-width:900px){ .grid-4{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
+@media (max-width:740px){ .grid-3, .grid-2, .grid-4{ grid-template-columns:minmax(0,1fr); } }
+.tag{ font-size:0.72rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:10px; }
+.card.dark .tag{ color:var(--peach); }
+.tag.push{ color:var(--rose-deep); }
+.pull{ font-family:var(--display); font-size:clamp(1.3rem, 3vw, 1.7rem); color:var(--rose-deep); margin-top:40px; max-width:760px; line-height:1.3; }
+.band-blush{ background:var(--blush); }
+.band-white{ background:#fff; }
+.band-peach{ background:color-mix(in srgb, var(--peach) 45%, var(--petal)); }
+.band-lilac{ background:color-mix(in srgb, var(--lilac) 35%, var(--petal)); }
+
+/* PRACTICE LIST */
+.practise{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); gap:48px; align-items:start; }
+@media (max-width:740px){ .practise{ grid-template-columns:minmax(0,1fr); gap:20px; } }
+.practise ol{ padding-left:22px; display:grid; gap:12px; color:var(--ink-soft); }
+
+/* OFFERS */
+.offers{ background:var(--ink); color:#E9D9E2; }
+.offers h2{ color:#fff; }
+.offers .intro{ color:#E9D9E2; }
+.offer{ background:color-mix(in srgb, #fff 8%, var(--ink)); border-radius:var(--radius); padding:34px 30px; display:flex; flex-direction:column; gap:12px; }
+.offer h3{ color:#fff; font-size:1.7rem; margin:0; }
+.offer p{ color:#E9D9E2; }
+.offer .tag{ color:var(--peach); margin:0; }
+.offer .meta{ color:#fff; font-size:0.95rem; }
+.offer .actions{ margin-top:auto; padding-top:8px; }
+
+/* LISTS */
+.two-lists{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:48px; }
+@media (max-width:740px){ .two-lists{ grid-template-columns:minmax(0,1fr); gap:32px; } }
+.two-lists ul{ padding-left:20px; display:grid; gap:10px; color:var(--ink-soft); }
+
+/* ABOUT */
+.about-grid{ display:grid; grid-template-columns:300px minmax(0,1fr); gap:56px; align-items:center; }
+@media (max-width:740px){ .about-grid{ grid-template-columns:minmax(0,1fr); gap:28px; } }
+.about-photo{ width:100%; max-width:300px; aspect-ratio:4/5; object-fit:cover; object-position:center 20%;
+  border-radius:46% 54% 52% 48% / 54% 46% 54% 46%; box-shadow:0 14px 44px color-mix(in srgb, var(--ink) 14%, transparent); }
+.about-text p + p{ margin-top:14px; }
+.about-sign{ font-family:var(--display); font-size:1.3rem; color:var(--rose-deep); margin:20px 0; }
+
+/* FOOTER (same as homepage) */
+footer{ padding:70px 0 50px; text-align:center; background:var(--ink); color:#E9D9E2; }
+footer .logo{ color:#fff; justify-content:center; margin-bottom:18px; font-size:1.4rem; }
+footer p{ color:#C9AFC0; font-size:0.95rem; }
+footer a{ color:var(--peach); text-decoration:none; }
+footer a:hover{ text-decoration:underline; }
+.footer-links{ display:flex; gap:24px; justify-content:center; margin:22px 0 30px; flex-wrap:wrap; }
+.tiny{ font-size:0.8rem; opacity:0.7; margin-top:26px; }
+</style>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="/"><span class="logo-dot"></span>Softer Dating</a>
+    <div class="nav-links">
+      <a href="/#why">Why</a>
+      <a href="/#events">Events</a>
+      <a href="/#faq">FAQ</a>
+      <a class="current" href="/for-men/" aria-current="page">For men</a>
+      <a href="/#coaching">1:1 Coaching</a>
+      <a class="btn btn-primary cta" href="#offers" style="padding:10px 22px;">See the offers</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">For men who want to date as themselves</p>
+    <h1>Be confident.<br>Don't be creepy.<br><em>Now what?</em></h1>
+    <p class="lede">You've heard both messages. Hardly anyone shows you how to do both at once. That's what we practise here: knowing what you want, saying it clearly, and being glad when someone tells you the truth.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#offers">See the two offers</a>
+      <a class="btn btn-ghost" href="mailto:hello@softerdating.dk">Ask me a question</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== TWO KINDS OF ADVICE ===================== -->
+<section class="band-white">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="eyebrow">Two kinds of advice</p>
+      <h2>Neither one helps</h2>
+      <p>Most dating advice for men falls on one of two sides.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card" style="background:var(--petal); box-shadow:none;">
+        <p class="tag">Side one</p>
+        <h3>Pickup culture</h3>
+        <p>Confidence without care. Lines, tricks and pushing past a no. It might get you a number. It won't get you a connection you can trust.</p>
+      </div>
+      <div class="card" style="background:var(--petal); box-shadow:none;">
+        <p class="tag">Side two</p>
+        <h3>"Just be yourself"</h3>
+        <p>Care without a map. Kind advice, and nothing to do in the moment your mind goes blank and your body says "not now".</p>
+      </div>
+      <div class="card dark">
+        <p class="tag">The way between</p>
+        <h3>Confident and caring</h3>
+        <p>Showing your interest clearly, and caring just as much about the answer. That's not a personality. It's a skill, and you can practise it.</p>
+      </div>
+    </div>
+    <p class="pull">Only when you can trust someone to say no can you fully trust their yes.</p>
+  </div>
+</section>
+
+<!-- ===================== BECOMING SAFER ===================== -->
+<section class="band-peach">
+  <div class="wrap">
+    <div style="max-width:760px;">
+      <p class="eyebrow">Becoming safer</p>
+      <h2>Not "safe" as in harmless. Safer as in someone people can trust, including you.</h2>
+      <p>I don't believe in perfectly safe. But you can become safer, in two directions at once.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Safer to be around</h3>
+        <p>Your interest is clear, and so is your respect. The person you're with can relax, because they know a no from them will land well with you.</p>
+      </div>
+      <div class="card">
+        <h3>Safer inside yourself</h3>
+        <p>You don't need the Performer to hold you up. Your body can settle, a no doesn't knock you over, and you can let yourself be seen.</p>
+      </div>
+    </div>
+    <p class="pull">The safer you feel inside, the safer you are to be around. That's when you can date as yourself.</p>
+  </div>
+</section>
+
+<!-- ===================== PARTS ===================== -->
+<section>
+  <div class="wrap">
+    <div style="max-width:720px;">
+      <p class="eyebrow">Why it's hard</p>
+      <h2>You're pulled both ways</h2>
+      <p>I work with parts-work. The idea is simple: we all have different inner voices, and each one is trying to protect us. Some push you forward. Some hold you back. There are no bad parts. We don't get rid of them, we get to know them, so they stop running the date for you.</p>
+    </div>
+    <div class="grid-4">
+      <div class="card"><p class="tag push">Pushes</p><h3>The Performer</h3><p>Funny, impressive, always on. Afraid you're not enough as you are.</p></div>
+      <div class="card"><p class="tag">Holds back</p><h3>The Careful One</h3><p>So afraid of being "that guy" that you never show you're interested.</p></div>
+      <div class="card"><p class="tag">Afterwards</p><h3>The Critic</h3><p>Replays every sentence on the bike home and hands you the verdict.</p></div>
+      <div class="card"><p class="tag">Holds back</p><h3>The Quiet One</h3><p>Says "I'm fine" and pulls away right when it gets close.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHAT WE PRACTISE ===================== -->
+<section class="band-lilac">
+  <div class="wrap practise">
+    <div>
+      <p class="eyebrow">What we practise</p>
+      <h2>Small things, done slowly</h2>
+      <p>In a room where it's okay to get them wrong.</p>
+    </div>
+    <ol>
+      <li><strong>Noticing what you want</strong>, before you start guessing what they want.</li>
+      <li><strong>Saying it in one small, clear sentence.</strong> "I'd like to see you again" beats ten hints.</li>
+      <li><strong>Asking</strong>, and actually wanting the answer.</li>
+      <li><strong>Hearing a no</strong> without collapsing, sulking or pushing.</li>
+      <li><strong>Staying present</strong> when your heart is beating fast. A little anxcited is fine.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== OFFERS ===================== -->
+<section class="offers" id="offers">
+  <div class="wrap">
+    <div style="max-width:720px;">
+      <p class="eyebrow" style="color:var(--peach);">Two ways in</p>
+      <h2>Start in a group, or one to one</h2>
+      <p class="intro">You don't have to know what you want yet.</p>
+    </div>
+    <div class="grid-2">
+      <div class="offer">
+        <p class="tag">Together with other men</p>
+        <h3>Workshops</h3>
+        <p>Evening workshops in a small group. We slow down the moments that matter, like the second before you say hi, notice what pushes and what holds back, and practise asking clearly and hearing a no. It's a relief to hear other men describe the freeze you thought was only yours.</p>
+        <p class="meta">First dates coming soon. Get a note when they open.</p>
+        <div class="actions">
+          <a class="btn btn-peach" href="/#newsletter">Put me on the list</a>
+        </div>
+      </div>
+      <div class="offer">
+        <p class="tag">Just you and me</p>
+        <h3>1:1 coaching</h3>
+        <p>We start with a free intro call. If it feels right, we work together to get to know the parts that push and the parts that hold back, and find your own way between them. For when you'd rather keep it private, or want to go deeper.</p>
+        <p class="meta">Free 20-minute intro call · single sessions 1,200–1,500 kr, sliding scale · packages from 2,900 kr<br>In Copenhagen or online · English, Danish or German</p>
+        <div class="actions">
+          <a class="btn btn-peach" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book a free intro call</a>
+          <a class="btn btn-line" href="https://parts-work.dk" target="_blank" rel="noopener">parts-work.dk</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== NOT / PRACTICAL ===================== -->
+<section class="band-blush">
+  <div class="wrap two-lists">
+    <div>
+      <h2>What this is not</h2>
+      <ul>
+        <li>Not pickup. No lines, no tricks, no "game".</li>
+        <li>Not "be nicer". Nice and hidden is still hidden.</li>
+        <li>No promise of a partner. You'll leave knowing yourself a bit better.</li>
+        <li>Not therapy. If something heavy comes up, I'll help you find the right support.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>The practical bits</h2>
+      <ul>
+        <li>For anyone who identifies as a man and dates, whoever you date.</li>
+        <li>Everything is an invitation. Watching counts as taking part.</li>
+        <li>Workshops in English. Coaching in English, Danish or German.</li>
+        <li>Questions? <a href="mailto:hello@softerdating.dk">hello@softerdating.dk</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="band-white" id="about">
+  <div class="wrap about-grid">
+    <img class="about-photo" src="/pictures/philipp-for-men.jpg" alt="Philipp smiling, arms crossed, in a light shirt">
+    <div class="about-text">
+      <p class="eyebrow">Who's behind this</p>
+      <h2>Hi, I'm Philipp</h2>
+      <p>I facilitate consent workshops and Softer Dating events in Copenhagen, and I'm a certified coach (Coachuddannelsen, ICF Level 2). My work draws on parts-work, Nonviolent Communication, the Wheel of Consent and the body.</p>
+      <p>Consent isn't a list of things you're not allowed to do. For me it's the way to more connection, and more fun. I don't think you need fixing. Some parts of you are working very hard, and they'd like a break.</p>
+      <p class="about-sign">Curious? Come as you are.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#offers">Pick a way in</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-dot"></span>Softer Dating</a>
+    <p>The embodied alternative to online dating. Copenhagen &amp; beyond.</p>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/softer_dating/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=61587041900164" target="_blank" rel="noopener">Facebook</a>
+      <a href="mailto:hello@softerdating.dk">hello@softerdating.dk</a>
+      <a href="https://parts-work.dk" target="_blank" rel="noopener">1:1 coaching with Philipp →</a>
+    </div>
+    <a class="btn btn-primary" href="/#events">Join the next evening</a>
+    <p class="tiny">© <span id="year"></span> Softer Dating · With soft love, Philipp</p>
+  </div>
+</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
