@@ -68,6 +68,56 @@
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "da",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hvad laver en datingcoach egentlig?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ikke replikker eller tricks. Vi ser på, hvad der sker i dig, når du kan lide nogen: overtænkningen, tilbageholdenheden, forsøget på at imponere. Så øver vi måder at vise interesse på, der føles som dig, og du tager dem med ud på dine egne dates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Er det scoretricks eller pickup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Pickup handler om at få en reaktion. Det her handler om at være tydelig om, hvad du vil, og samtidig respektere den andens frihed, også deres nej."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Er det coaching eller terapi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Coaching. Det er et læringsrum for dit datingliv, som det er nu, ikke behandling. Hvis du bærer på noget, der kræver en terapeut, kommer det først."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan vi mødes online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Sessionerne foregår fysisk i København eller online over video, på dansk, engelsk eller tysk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvad koster det?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Den første samtale på 20 minutter er gratis. En første session på 45 minutter koster 495 kr. Enkeltsessioner og forløb står på parts-work.dk."
+      }
+    }
+  ]
+}
+</script>
+
 <!-- ===================== FONTS ===================== -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -114,6 +164,17 @@ section{ padding:88px 0; }
 .dark h2, .dark h3{ color:#fff; }
 .dark p, .dark li{ color:var(--on-dark); }
 .dark .eyebrow{ color:var(--peach); }
+
+/* FAQ */
+.faq{ background:#fff; }
+.faq .wrap{ max-width:820px; }
+.faq details{ border-top:1px solid var(--blush); padding:20px 0; }
+.faq details:last-of-type{ border-bottom:1px solid var(--blush); }
+.faq summary{ cursor:pointer; list-style:none; font-family:var(--display); font-size:1.3rem; color:var(--ink); display:flex; justify-content:space-between; gap:16px; align-items:center; }
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary .plus{ color:var(--rose-deep); font-family:var(--body); font-size:1.8rem; line-height:1; transition:transform .2s; }
+.faq details[open] .plus{ transform:rotate(45deg); }
+.faq details p{ margin-top:12px; }
 
 /* NAV (same as homepage) */
 nav{ position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--petal) 88%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid color-mix(in srgb, var(--ink) 8%, transparent); }
@@ -357,6 +418,33 @@ footer a:hover{ text-decoration:underline; }
           <tr><td><a href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book en gratis samtale på 20 minutter</a></td><td>Næste workshop: kommer snart. <a href="/da/#newsletter">Få besked</a></td></tr>
         </tbody>
       </table>
+    </details>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Det spørger mænd om, før de booker</h2>
+    <details>
+      <summary>Hvad laver en datingcoach egentlig?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Ikke replikker eller tricks. Vi ser på, hvad der sker i dig, når du kan lide nogen: overtænkningen, tilbageholdenheden, forsøget på at imponere. Så øver vi måder at vise interesse på, der føles som dig, og du tager dem med ud på dine egne dates.</p>
+    </details>
+    <details>
+      <summary>Er det scoretricks eller pickup?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Nej. Pickup handler om at få en reaktion. Det her handler om at være tydelig om, hvad du vil, og samtidig respektere den andens frihed, også deres nej.</p>
+    </details>
+    <details>
+      <summary>Er det coaching eller terapi?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Coaching. Det er et læringsrum for dit datingliv, som det er nu, ikke behandling. Hvis du bærer på noget, der kræver en terapeut, kommer det først.</p>
+    </details>
+    <details>
+      <summary>Kan vi mødes online?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Ja. Sessionerne foregår fysisk i København eller online over video, på dansk, engelsk eller tysk.</p>
+    </details>
+    <details>
+      <summary>Hvad koster det?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Den første samtale på 20 minutter er gratis. En første session på 45 minutter koster 495 kr. Enkeltsessioner og forløb står på <a href="https://parts-work.dk/#work" target="_blank" rel="noopener">parts-work.dk</a>.</p>
     </details>
   </div>
 </section>

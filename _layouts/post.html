@@ -32,6 +32,7 @@ layout: base
         <a class="btn btn-primary" id="next-event-btn" href="{{ home }}#events">{% if da %}Se kommende events{% else %}See upcoming events{% endif %}</a>
         <a class="btn btn-ghost" href="{{ home }}#newsletter">{% if da %}Få nye indlæg på mail{% else %}Get new posts by email{% endif %}</a>
       </div>
+      {% if page.coaching_cta %}<p class="coaching-cta"><a href="{% if da %}/da/for-maend/{% else %}/for-men/{% endif %}">{% if da %}Kender du dig selv i det her? Personlig datingcoaching for mænd →{% else %}Recognise yourself in this? Personal dating coaching for men →{% endif %}</a></p>{% endif %}
     </aside>
 
     <a class="back" href="/blog/">← {% if da %}Alle indlæg{% else %}All posts{% endif %}</a>
