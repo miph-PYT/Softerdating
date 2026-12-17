@@ -450,6 +450,19 @@ footer a:hover{ text-decoration:underline; }
 .nl-privacy p{ font-size:0.85rem; margin-top:8px; }
 .nl-form select.nl-year{ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23A84A72' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 18px center; padding-right:44px; }
 .nl-form select.nl-year:has(option[value=""]:checked){ color:#A48A99; }
+/* ===== For men teaser ===== */
+.men-teaser{ padding:0 0 88px; }
+.men-card{ background:var(--ink); border-radius:var(--radius); padding:48px; display:grid; grid-template-columns:minmax(0,1fr) 260px; gap:40px; align-items:center; }
+.men-card h2{ color:#fff; }
+.men-card h2 em{ color:var(--peach); }
+.men-card p{ color:#E9D9E2; margin-bottom:24px; }
+.men-card img{ width:260px; height:260px; border-radius:50%; object-fit:cover; object-position:center 22%; }
+.men-btn{ background:var(--peach); color:var(--ink); }
+.men-btn:hover{ transform:translateY(-2px); }
+@media (max-width:740px){
+  .men-card{ grid-template-columns:minmax(0,1fr); padding:36px 28px; gap:28px; }
+  .men-card img{ width:180px; height:180px; order:-1; }
+}
 </style>
 </head>
 <body>
@@ -545,6 +558,21 @@ footer a:hover{ text-decoration:underline; }
     <h2>Kom og vær med</h2>
     <p>Aftenerne er inddelt efter aldersgrupper, med 25–40 mennesker i rummet.</p>
     <div class="events-list" id="events-list"></div>
+  </div>
+</section>
+
+<!-- ===================== FOR MEN TEASER ===================== -->
+<section class="men-teaser" id="for-maend">
+  <div class="wrap">
+    <div class="men-card">
+      <div>
+        <p class="eyebrow" style="color:var(--peach);">For mænd, der vil date som sig selv</p>
+        <h2>Vær selvsikker. Vær ikke creepy. <em>Og&nbsp;hvad&nbsp;så&nbsp;nu?</em></h2>
+        <p>Personlig datingcoaching for mænd. Mindre præstation, mere nærvær.</p>
+        <a class="btn men-btn" href="/da/for-maend/">Læs mere</a>
+      </div>
+      <img src="../pictures/philipp-for-men.jpg" alt="Philipp smiler med armene over kors" loading="lazy">
+    </div>
   </div>
 </section>
 
