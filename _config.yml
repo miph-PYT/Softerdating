@@ -22,6 +22,11 @@ defaults:
     values:
       layout: post
       permalink: /blog/:title/
+  # Keep the after-signup thank-you page out of Google and the sitemap
+  - scope:
+      path: "thanks"
+    values:
+      sitemap: false
 
 exclude:
   - README.md
