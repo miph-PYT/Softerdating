@@ -246,12 +246,24 @@ nav{ position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--pet
 .box{ background:var(--raised); border-radius:var(--radius); padding:32px; }
 .box h3{ margin-bottom:14px; }
 .box ul, .box ol{ padding-left:22px; display:grid; gap:10px; }
+#coaching .grid-2{ grid-template-columns:minmax(0,1fr); }
+#coaching .grid-2 > .box:first-child{ order:2; padding:clamp(28px, 5vw, 44px); background:color-mix(in srgb, var(--rose) 22%, var(--raised)); }
+#coaching .grid-2 > .box:first-child h3{ font-size:clamp(1.6rem, 3.4vw, 2.1rem); margin-bottom:22px; }
+#coaching .grid-2 > .box:first-child ul{ list-style:none; counter-reset:work; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px 36px; padding-left:0; }
+@media (max-width:740px){ #coaching .grid-2 > .box:first-child ul{ grid-template-columns:minmax(0,1fr); } }
+#coaching .grid-2 > .box:first-child li{ list-style:none; counter-increment:work; padding:22px 24px 24px; border-radius:20px; background:color-mix(in srgb, var(--ink) 35%, transparent); font-family:var(--display); font-size:clamp(1.15rem, 2.2vw, 1.35rem); line-height:1.3; color:#fff; }
+#coaching .grid-2 > .box:first-child li::before{ content:counter(work, decimal-leading-zero); display:block; font-family:var(--display); font-style:italic; font-size:clamp(2rem, 4vw, 2.6rem); line-height:1; color:var(--peach); margin-bottom:14px; }
 .practical{ background:var(--petal); border-radius:var(--radius); padding:clamp(44px, 8vw, 88px) clamp(24px, 6vw, 72px); margin-top:20px; text-align:center; }
 .practical .practical-line{ color:var(--ink); font-size:clamp(1.9rem, 4.5vw, 3.2rem); line-height:1.2; margin:0 0 36px; }
 @media (max-width:600px){ .practical .practical-line br{ display:none; } }
 .practical .btn{ font-weight:500; letter-spacing:.02em; font-size:1.1rem; padding:18px 38px; }
 .practical .facts{ color:var(--ink-soft); margin-top:26px; line-height:1.8; }
 .practical .facts a{ color:var(--rose-deep); }
+.offer-head .who{ font-family:var(--display); font-size:clamp(1.1rem, 2.4vw, 1.35rem); line-height:1.35; color:#fff; margin-bottom:14px; }
+.offer-head .who .ans{ color:color-mix(in srgb, var(--rose) 40%, #fff); }
+.steps li{ margin-bottom:12px; }
+.steps strong{ color:var(--peach); font-weight:500; }
+.steps .meta{ display:block; font-size:0.85rem; opacity:0.75; margin-top:2px; }
 .practical .fine{ color:var(--ink-soft); font-size:0.88rem; max-width:500px; margin:22px auto 0; }
 
 /* COMPARISON (collapsed by default) */
@@ -366,7 +378,8 @@ footer a:hover{ text-decoration:underline; }
       <p class="eyebrow">Personlig datingcoaching for mænd</p>
       <h2>Date som dig selv</h2>
       <p class="sub">Stop med at overtænke. Tag kontakt.</p>
-      <p>Et personligt coachingforløb for mænd, der gerne vil føle sig mere trygge ved at vise tiltrækning, navigere i usikkerhed og skabe ægte forbindelser.</p>
+      <p class="who">Hvem går egentlig på dine dates?<br><span class="ans">Den, der overtænker?<br>Den, der spiller cool?<br>Den søde fyr?<br>Den, der prøver at imponere?</span></p>
+      <p>Få adgang til hele dig, og kom ud af at sidde fast i en snæver udgave af, hvem du er.</p>
     </div>
     <div class="grid-2">
       <div class="box">
@@ -379,19 +392,18 @@ footer a:hover{ text-decoration:underline; }
       </div>
       <div class="box">
         <h3>Sådan foregår det</h3>
-        <ol>
-          <li>Start med en gratis samtale på 20 minutter.</li>
-          <li>Find de situationer og mønstre, du gerne vil arbejde med.</li>
-          <li>Udforsk og øv nye måder at møde dem på.</li>
-          <li>Tag det, du lærer, med ud i dit eget datingliv.</li>
+        <ol class="steps">
+          <li><strong>Se, hvem der styrer.</strong> Vi kigger på ét øjeblik, der bliver ved med at gå skævt, og hvem der dukker op i det. <span class="meta">Gratis, 20 min</span></li>
+          <li><strong>Mød den, der dater for dig.</strong> Lær den del at kende: hvad den er bange for, og hvad den prøver at give dig. <span class="meta">Første session, 45 min, 495 kr.</span></li>
+          <li><strong>Dat med hele dig.</strong> Øv dig i at lade den del sidde ved siden af dig i stedet for bag rattet, og tag det med ud på rigtige dates. <span class="meta">Forløb på parts-work.dk</span></li>
         </ol>
       </div>
     </div>
     <div class="practical">
-      <h2 class="practical-line">Du behøver ikke blive en anden<br>for at blive valgt.</h2>
-      <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Lad os tale om det · 20 min, gratis</a>
+      <h2 class="practical-line">Du behøver ikke blive en anden for at blive valgt.</h2>
+      <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Find ud af, hvem der styrer · gratis</a>
       <p class="facts">1:1 med Philipp · København eller online · dansk, engelsk eller tysk<br>
-      Eller <a href="https://cal.com/philippm/intro-session" target="_blank" rel="noopener">book første session, 45 min, 495 kr.</a> Forløb og priser på <a href="https://parts-work.dk/#work" target="_blank" rel="noopener">parts-work.dk</a>.</p>
+      Eller <a href="https://cal.com/philippm/intro-session" target="_blank" rel="noopener">mød den, der dater for dig</a>, i en første session (45 min, 495 kr.). Forløb og priser på <a href="https://parts-work.dk/#work" target="_blank" rel="noopener">parts-work.dk</a>.</p>
       <p class="fine">Det her er coaching. Vi arbejder med din datingadfærd og de valg, du træffer — ikke behandling. Jeg lover dig ikke en kæreste. Jeg hjælper dig med at date på en måde, hvor du kan være dig selv.</p>
     </div>
 
