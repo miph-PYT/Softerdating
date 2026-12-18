@@ -264,6 +264,14 @@ nav{ position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--pet
 .steps li{ margin-bottom:12px; }
 .steps strong{ color:var(--peach); font-weight:500; }
 .steps .meta{ display:block; font-size:0.85rem; opacity:0.75; margin-top:2px; }
+#coaching .grid-2 > .box:last-child{ padding:clamp(28px, 5vw, 44px); }
+#coaching .grid-2 > .box:last-child h3{ font-size:clamp(1.6rem, 3.4vw, 2.1rem); margin-bottom:22px; }
+#coaching .steps{ list-style:none; padding-left:0; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px 36px; counter-reset:step; }
+@media (max-width:740px){ #coaching .steps{ grid-template-columns:minmax(0,1fr); } }
+#coaching .steps li{ counter-increment:step; margin-bottom:0; padding:22px 24px 24px; border-radius:20px; background:color-mix(in srgb, var(--ink) 35%, transparent); }
+#coaching .steps li::before{ content:counter(step, decimal-leading-zero); display:block; font-family:var(--display); font-style:italic; font-size:clamp(2rem, 4vw, 2.6rem); line-height:1; color:var(--peach); margin-bottom:14px; }
+#coaching .steps strong{ display:block; font-family:var(--display); font-size:clamp(1.15rem, 2.2vw, 1.35rem); line-height:1.3; color:#fff; margin-bottom:8px; }
+#coaching .steps .meta{ margin-top:12px; }
 .practical .fine{ color:var(--ink-soft); font-size:0.88rem; max-width:500px; margin:22px auto 0; }
 
 /* COMPARISON (collapsed by default) */
@@ -400,7 +408,7 @@ footer a:hover{ text-decoration:underline; }
       </div>
     </div>
     <div class="practical">
-      <h2 class="practical-line">Du behøver ikke blive en anden for at blive valgt.</h2>
+      <h2 class="practical-line">Oplev at date som hele dig.</h2>
       <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Find ud af, hvem der styrer · gratis</a>
       <p class="facts">1:1 med Philipp · København eller online · dansk, engelsk eller tysk<br>
       Eller <a href="https://cal.com/philippm/intro-session" target="_blank" rel="noopener">mød den, der dater for dig</a>, i en første session (45 min, 495 kr.). Forløb og priser på <a href="https://parts-work.dk/#work" target="_blank" rel="noopener">parts-work.dk</a>.</p>
