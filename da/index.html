@@ -164,6 +164,23 @@ nav{
 .lang-switch{ font-size:0.85rem; letter-spacing:0.05em; }
 .lang-switch{ font-size:0.85rem; letter-spacing:0.05em; }
 @media (max-width:680px){ .nav-links a:not(.cta):not(.lang-switch){ display:none; } }
+.menu-btn{ display:none; width:44px; height:44px; margin-left:-6px; border:0; background:transparent; color:var(--ink); cursor:pointer; border-radius:50%; align-items:center; justify-content:center; }
+.menu-btn span, .menu-btn span::before, .menu-btn span::after{ display:block; width:20px; height:2px; background:currentColor; border-radius:2px; position:relative; transition:transform .2s ease, background .2s ease; }
+.menu-btn span::before, .menu-btn span::after{ content:""; position:absolute; left:0; }
+.menu-btn span::before{ top:-6px; } .menu-btn span::after{ top:6px; }
+nav.open .menu-btn span{ background:transparent; }
+nav.open .menu-btn span::before{ transform:translateY(6px) rotate(45deg); }
+nav.open .menu-btn span::after{ transform:translateY(-6px) rotate(-45deg); }
+.mobile-menu{ display:none; }
+@media (max-width:680px){
+  .menu-btn{ display:inline-flex; }
+  .nav-links a.lang-switch{ display:none; }
+  .mobile-menu a.lang-switch{ font-family:var(--body); font-size:1rem; letter-spacing:0; color:var(--ink-soft); }
+  nav.open .mobile-menu{ display:flex; flex-direction:column; padding:6px 24px 18px; border-top:1px solid color-mix(in srgb, var(--ink) 8%, transparent); }
+  .mobile-menu a{ display:block; padding:12px 0; font-family:var(--display); font-size:1.25rem; color:var(--ink); text-decoration:none; border-bottom:1px solid color-mix(in srgb, var(--ink) 6%, transparent); }
+  .mobile-menu a:last-child{ border-bottom:0; }
+  .mobile-menu a.current{ color:var(--rose-deep); }
+}
 
 /* ===================== BUTTONS ===================== */
 .btn{
@@ -481,6 +498,7 @@ footer a:hover{ text-decoration:underline; }
       <a href="#coaching">1:1 Coaching</a>
       <a class="lang-switch" href="../" title="English version">EN</a>
       <a class="btn btn-primary cta" href="#events" style="padding:10px 22px;">Join an event!</a>
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
     </div>
   </div>
 </nav>
@@ -859,6 +877,25 @@ document.getElementById("year").textContent = new Date().getFullYear();
     .then(function(){ btn.disabled=false; btn.innerHTML=label; });
   });
 })();
+</script>
+<script>
+{
+  const nav = document.querySelector('nav'), btn = nav && nav.querySelector('.menu-btn');
+  if (btn) {
+    const menu = document.createElement('div');
+    menu.className = 'mobile-menu'; menu.id = 'mobile-menu';
+    nav.append(menu);
+    const close = () => { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
+    btn.addEventListener('click', () => {
+      menu.replaceChildren(...[...nav.querySelectorAll('.nav-links a:not(.cta)')]
+        .filter(a => !a.hidden).map(a => { const c = a.cloneNode(true); c.removeAttribute('id'); if (a.classList.contains('lang-switch')) c.textContent = a.title || a.textContent; return c; }));
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    menu.addEventListener('click', e => { if (e.target.closest('a')) close(); });
+    addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  }
+}
 </script>
 </body>
 </html>
