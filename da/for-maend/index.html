@@ -18,7 +18,7 @@
 <link rel="alternate" hreflang="x-default" href="https://www.softerdating.dk/for-men/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Date som dig selv · Datingcoaching for mænd i København">
-<meta property="og:description" content="Vær selvsikker. Vær ikke creepy. Og hvad så nu? Mindre præstation, mere nærvær. Coaching med Philipp i København eller online.">
+<meta property="og:description" content="Vær selvsikker. Uden at være creepy. Men hvordan? Mindre præstation, mere nærvær. Coaching med Philipp i København eller online.">
 <meta property="og:url" content="https://www.softerdating.dk/da/for-maend/">
 <meta property="og:image" content="https://www.softerdating.dk/pictures/philipp-portrait.jpg">
 <meta property="og:site_name" content="Softer Dating">
@@ -95,7 +95,7 @@
       "name": "Er det coaching eller terapi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Coaching. Det er et læringsrum for dit datingliv, som det er nu, ikke behandling. Hvis du bærer på noget, der kræver en terapeut, kommer det først."
+        "text": "Coaching. Det er et læringsrum for dit datingliv, som det er nu, ikke behandling. Hvis du bærer på noget, der kræver en terapeut, siger jeg det ærligt og hjælper dig med at finde den rette hjælp, så du kan starte der."
       }
     },
     {
@@ -321,6 +321,32 @@ footer a{ color:var(--peach); text-decoration:none; }
 footer a:hover{ text-decoration:underline; }
 .footer-links{ display:flex; gap:24px; justify-content:center; margin:22px 0 30px; flex-wrap:wrap; }
 .tiny{ font-size:0.8rem; opacity:0.7; margin-top:26px; }
+
+.ts{ max-width:46rem; }
+.ts-track{ display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+.ts-track::-webkit-scrollbar{ display:none; }
+.ts-slide{ flex:0 0 100%; scroll-snap-align:start; margin:0; padding:0 2px; }
+.ts-slide blockquote{ margin:0; }
+.ts-slide blockquote p{ margin:0 0 1rem; }
+.ts-slide blockquote p::before{ content:"“"; }
+.ts-slide blockquote p::after{ content:"”"; }
+.ts-slide figcaption{ font-size:0.92rem; }
+.ts-controls{ display:flex; align-items:center; gap:14px; margin-top:22px; }
+.ts-controls > button{ width:42px; height:42px; border-radius:50%; background:transparent; cursor:pointer; font-size:1.1rem; line-height:1; }
+.ts-dots{ display:flex; gap:8px; }
+.ts-dots button{ width:9px; height:9px; padding:0; border:0; border-radius:50%; cursor:pointer; opacity:0.3; }
+.ts-dots button[aria-current="true"]{ opacity:1; transform:scale(1.25); }
+@media (prefers-reduced-motion: reduce){ .ts-track{ scroll-behavior:auto; } }
+
+.voices{ background:var(--petal); padding:72px 0; }
+.voices .ts{ max-width:760px; }
+.voices .ts-slide blockquote p{ font-family:var(--display); font-size:clamp(1.25rem, 2.8vw, 1.6rem); line-height:1.35; color:var(--ink); }
+.voices .ts-slide blockquote p::before, .voices .ts-slide blockquote p::after{ color:var(--rose); }
+.voices .ts-slide figcaption{ color:var(--ink-soft); }
+.voices .ts-slide figcaption strong{ color:var(--rose-deep); }
+.voices .ts-controls > button{ border:1.5px solid color-mix(in srgb, var(--ink) 25%, transparent); color:var(--ink); }
+.voices .ts-controls > button:hover{ border-color:var(--ink); }
+.voices .ts-dots button{ background:var(--rose-deep); }
 </style>
 </head>
 <body>
@@ -345,7 +371,7 @@ footer a:hover{ text-decoration:underline; }
 <header class="hero" id="top">
   <div class="wrap">
     <div class="hero-text">
-      <h1><span class="eyebrow h1-eyebrow">Personlig datingcoaching for mænd</span>Vær selvsikker.<br>Vær ikke creepy.<br><em>Og hvad så nu?</em></h1>
+      <h1><span class="eyebrow h1-eyebrow">Personlig datingcoaching for mænd</span>Vær selvsikker.<br>Uden at være creepy.<br><em>Men hvordan?</em></h1>
       <p class="tagline">Mindre præstation. Mere nærvær.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book en gratis samtale på 20 minutter</a>
@@ -422,7 +448,7 @@ footer a:hover{ text-decoration:underline; }
         <ol class="steps">
           <li><strong>Se, hvem der styrer.</strong> Vi kigger på ét øjeblik, der bliver ved med at gå skævt, og hvem der dukker op i det. <span class="meta">Gratis, 20 min</span></li>
           <li><strong>Mød den, der dater for dig.</strong> Lær den del at kende: hvad den er bange for, og hvad den prøver at give dig. <span class="meta">Første session, 45 min, 495 kr.</span></li>
-          <li><strong>Dat med hele dig.</strong> Øv dig i at lade den del sidde ved siden af dig i stedet for bag rattet, og tag det med ud på rigtige dates. <span class="meta">Forløb på parts-work.dk</span></li>
+          <li><strong>Date med hele dig.</strong> Øv dig i at lade den del sidde ved siden af dig i stedet for bag rattet, og tag det med ud på rigtige dates. <span class="meta">Forløb på parts-work.dk</span></li>
         </ol>
       </div>
     </div>
@@ -451,6 +477,36 @@ footer a:hover{ text-decoration:underline; }
   </div>
 </section>
 
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="voices" id="voices">
+  <div class="wrap">
+    <p class="eyebrow">Fra tidligere coachingklienter</p>
+    <h2>Sådan er det at arbejde med mig</h2>
+    <div class="ts" data-slider aria-roledescription="carousel" aria-label="Det siger tidligere coachingklienter">
+      <div class="ts-track">
+      <figure class="ts-slide">
+        <blockquote><p>Philipp has helped me get in touch with deep feelings of sadness and frustration, particularly related to the topic of love. I dated a lot but never found a good match… This time it is actually happening!</p></blockquote>
+        <figcaption><strong>Kathrin</strong> · Administrativ koordinator</figcaption>
+      </figure>
+      <figure class="ts-slide">
+        <blockquote><p>Philipp really helped me to make sense of the mess that's usually going on in my head. His ability to listen empathically and to reflect back to me what I was saying made me feel heard and understood.</p></blockquote>
+        <figcaption><strong>Benjamin</strong> · Studerende</figcaption>
+      </figure>
+      <figure class="ts-slide">
+        <blockquote><p>Philipp is a natural talent at coaching. Very observant and skilled at gently nudging the conversation along the most beneficial path. A session never ends without actionable insights. Ever.</p></blockquote>
+        <figcaption><strong>Michael</strong> · Fundraiser</figcaption>
+      </figure>
+      </div>
+      <div class="ts-controls">
+        <button type="button" class="ts-prev" aria-label="Forrige citat">←</button>
+        <div class="ts-dots"></div>
+        <button type="button" class="ts-next" aria-label="Næste citat">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===================== FAQ ===================== -->
 <section class="faq" id="faq">
   <div class="wrap">
@@ -465,7 +521,7 @@ footer a:hover{ text-decoration:underline; }
     </details>
     <details>
       <summary>Er det coaching eller terapi?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>Coaching. Det er et læringsrum for dit datingliv, som det er nu, ikke behandling. Hvis du bærer på noget, der kræver en terapeut, kommer det først.</p>
+      <p>Coaching. Det er et læringsrum for dit datingliv, som det er nu, ikke behandling. Hvis du bærer på noget, der kræver en terapeut, siger jeg det ærligt og hjælper dig med at finde den rette hjælp, så du kan starte der.</p>
     </details>
     <details>
       <summary>Kan vi mødes online?<span class="plus" aria-hidden="true">+</span></summary>
@@ -530,6 +586,42 @@ footer a:hover{ text-decoration:underline; }
     addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   }
 }
+</script>
+
+<script>
+/* Testimonial slider: one quote at a time, switched by the reader. No autoplay. */
+document.querySelectorAll('[data-slider]').forEach(function (root) {
+  var track = root.querySelector('.ts-track');
+  var slides = Array.prototype.slice.call(track.children);
+  var dots = root.querySelector('.ts-dots');
+  var prev = root.querySelector('.ts-prev'), next = root.querySelector('.ts-next');
+  var current = 0;
+  slides.forEach(function (s, i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Vis citat ' + (i + 1) + ' af ' + slides.length);
+    b.addEventListener('click', function () { go(i); });
+    dots.appendChild(b);
+  });
+  function go(i) {
+    i = (i + slides.length) % slides.length;
+    track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+    mark(i);
+  }
+  function mark(i) {
+    current = i;
+    Array.prototype.forEach.call(dots.children, function (d, j) { d.setAttribute('aria-current', j === i ? 'true' : 'false'); });
+    slides.forEach(function (s, j) { s.setAttribute('aria-hidden', j === i ? 'false' : 'true'); });
+  }
+  prev.addEventListener('click', function () { go(current - 1); });
+  next.addEventListener('click', function () { go(current + 1); });
+  var t;
+  track.addEventListener('scroll', function () {
+    clearTimeout(t);
+    t = setTimeout(function () { mark(Math.round(track.scrollLeft / track.clientWidth)); }, 80);
+  });
+  mark(0);
+});
 </script>
 </body>
 </html>
