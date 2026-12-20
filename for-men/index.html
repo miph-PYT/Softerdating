@@ -63,6 +63,13 @@
       "price": "495",
       "priceCurrency": "DKK",
       "url": "https://cal.com/philippm/intro-session"
+    },
+    {
+      "@type": "Offer",
+      "name": "Date as Yourself: five 75-minute sessions over three months",
+      "price": "5600",
+      "priceCurrency": "DKK",
+      "url": "https://cal.com/philippm/core"
     }
   ]
 }
@@ -76,18 +83,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does a dating coach actually do?",
+      "name": "Is this pickup or \"game\"?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not lines or tricks. We look at what happens in you when you like someone: the overthinking, the holding back, the trying to impress. Then we practise ways of showing interest that feel like you, and you take them into your actual dates."
+        "text": "No. Pickup trains the \"be confident\" voice and ignores the other one. This is about being clear about what you want while respecting the other person's freedom, including their no."
       }
     },
     {
       "@type": "Question",
-      "name": "Is this pickup or \"game\"?",
+      "name": "What does a dating coach actually do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Pickup is about getting a reaction. This is about being clear about what you want while respecting the other person's freedom, including their no."
+        "text": "Not lines or tricks. We look at what happens in you when you like someone: the overthinking, the holding back, the trying to impress. Then we practise ways of showing interest that feel like you, and you take them into your actual dates."
       }
     },
     {
@@ -100,18 +107,26 @@
     },
     {
       "@type": "Question",
-      "name": "Can we do it online?",
+      "name": "What does it cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Sessions are in person in Copenhagen or online by video, in English, Danish or German."
+        "text": "The first 20-minute conversation is free. The first session is 495 DKK for 45 minutes. The five-session journey is 5,600 DKK, or 4,500 DKK with the New Year price until 31 January. Single 60-minute sessions are 1,200–1,500 DKK on a sliding scale. If you book a package within 13 days of your first session, the 495 DKK comes off. All prices include VAT."
       }
     },
     {
       "@type": "Question",
-      "name": "What does it cost?",
+      "name": "How many sessions will I need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The first 20-minute conversation is free. A 45-minute first session is 495 DKK. Single sessions and packages are listed on parts-work.dk."
+        "text": "The journey is five sessions over about three months. If you want something lighter, there's a 3-session package over four weeks, or single sessions around a specific situation. We decide together after the first session."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we do it online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. In person in Copenhagen or online by video, in English, Danish or German."
       }
     }
   ]
@@ -347,11 +362,68 @@ footer a:hover{ text-decoration:underline; }
 .voices .ts-controls > button{ border:1.5px solid color-mix(in srgb, var(--ink) 25%, transparent); color:var(--ink); }
 .voices .ts-controls > button:hover{ border-color:var(--ink); }
 .voices .ts-dots button{ background:var(--rose-deep); }
+
+/* Date as Yourself: parts cards, package, confidence-and-care layout */
+.hero .tagline{ margin:22px 0 14px; }
+.hero .outcome{ font-size:1.15rem; max-width:520px; margin-bottom:32px; color:var(--ink-soft); }
+.recog .parts{ grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; margin:18px 0 22px; }
+@media (max-width:640px){ .recog .parts{ grid-template-columns:minmax(0,1fr); } }
+.recog .part{ padding:24px 26px; }
+.recog .part h3{ font-size:1.35rem; margin-bottom:8px; }
+.recog .part p{ font-size:1rem; }
+.recog .part p.protects{ margin-top:12px !important; padding-top:12px; border-top:1px solid var(--line-dk); color:var(--peach); font-size:0.92rem; }
+.recog .test-cta{ margin-top:26px; }
+.btn-peach{ background:var(--peach); color:var(--ink); }
+#coaching .grid-2 > .box:first-child ul.focus{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+@media (max-width:740px){ #coaching .grid-2 > .box:first-child ul.focus{ grid-template-columns:minmax(0,1fr); } }
+#coaching ul.focus li span{ display:block; font-family:var(--body); font-size:1rem; color:var(--on-dark); margin-top:8px; line-height:1.55; }
+.package{ margin-top:20px; background:var(--raised); border-radius:var(--radius); padding:clamp(28px, 5vw, 48px); }
+.package .eyebrow{ margin-bottom:8px; }
+.package h3{ font-size:clamp(1.8rem, 4vw, 2.5rem); margin-bottom:10px; }
+.package .pk-intro{ max-width:640px; font-size:1.1rem; }
+.stages{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px; margin:30px 0 26px; }
+@media (max-width:740px){ .stages{ grid-template-columns:minmax(0,1fr); } }
+.stage{ border-top:2px solid var(--peach); padding-top:16px; }
+.stage .when{ font-size:0.78rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--peach); }
+.stage h4{ font-family:var(--display); font-weight:400; font-size:1.5rem; color:#fff; margin:4px 0 8px; }
+.package .between{ font-style:italic; }
+.pk-facts{ display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:1px; background:var(--line-dk); border-radius:18px; overflow:hidden; margin-top:26px; }
+@media (max-width:740px){ .pk-facts{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
+.pk-facts div{ background:color-mix(in srgb, var(--ink) 35%, var(--raised)); padding:16px 20px; }
+.pk-facts dt{ font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--peach); font-weight:700; }
+.pk-facts dd{ color:#fff; margin-top:4px; }
+.pk-price{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; margin-top:26px; }
+.pk-price .price{ font-family:var(--display); font-size:clamp(1.5rem, 3.4vw, 2rem); color:#fff; }
+.pk-price .price small{ display:block; font-family:var(--body); font-size:0.95rem; color:var(--on-dark); margin-top:4px; }
+.pk-price .credit{ flex-basis:100%; font-size:0.95rem; }
+
+.hero .bind-line{ font-size:1.15rem; max-width:540px; color:var(--ink-soft); margin:22px 0 10px; }
+.hero .tagline{ margin:10px 0 32px; }
+.bind-cols{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:22px; margin:30px 0 26px; }
+@media (max-width:740px){ .bind-cols{ grid-template-columns:minmax(0,1fr); } }
+.bind-col h3.voice{ font-size:clamp(1.6rem, 3.6vw, 2.2rem); color:#fff; }
+.bind-col .so{ color:var(--peach); font-family:var(--display); font-style:italic; font-size:1.2rem; margin:4px 0 14px; }
+.bind-col .part{ margin-top:12px; }
+.recog .part p.protects{ margin-top:12px !important; padding-top:12px; border-top:1px solid var(--line-dk); color:var(--peach); font-size:0.92rem; }
+.recog .part p{ font-size:1rem; }
+.recog .part h3{ font-size:1.3rem; margin-bottom:6px; }
+.wayout h2{ font-size:clamp(2rem, 5vw, 3.2rem); max-width:860px; color:var(--rose-deep); }
+.wayout .intro{ max-width:680px; font-size:1.15rem; }
+.wayout .shift h3{ margin-bottom:4px; }
+.duo{ display:flex; gap:10px; flex-wrap:wrap; margin-top:22px; }
+.duo span{ background:var(--blush); color:var(--ink); border-radius:999px; padding:8px 16px; font-weight:700; font-size:0.95rem; }
+.duo span.and{ background:transparent; color:var(--rose-deep); padding:8px 2px; }
+#coaching .grid-2 > .box:first-child{ background:var(--raised); }
+#coaching .grid-2 > .box:first-child ol.steps li{ font-family:var(--body); font-size:1rem; line-height:1.6; color:var(--on-dark); }
+.trust .about-grid{ margin-bottom:56px; }
+.pk-outcomes{ list-style:none; display:grid; gap:18px; margin-top:14px; max-width:640px; }
+.pk-outcomes li{ color:#fff; font-family:var(--display); font-size:clamp(1.1rem, 2.4vw, 1.3rem); line-height:1.35; padding-left:22px; position:relative; }
+.pk-outcomes li span{ display:block; font-family:var(--body); font-size:1rem; line-height:1.55; color:var(--on-dark); margin-top:4px; }
+.pk-outcomes li::before{ content:""; position:absolute; left:0; top:0.55em; width:9px; height:9px; border-radius:50%; background:var(--peach); }
 </style>
 </head>
 <body>
 
-<!-- ===================== NAV ===================== -->
 <nav>
   <div class="nav-inner">
     <a class="logo" href="/"><span class="logo-dot"></span>Softer Dating</a>
@@ -367,11 +439,12 @@ footer a:hover{ text-decoration:underline; }
   </div>
 </nav>
 
-<!-- ===================== HERO ===================== -->
+<!-- 1 HERO -->
 <header class="hero" id="top">
   <div class="wrap">
     <div class="hero-text">
       <h1><span class="eyebrow h1-eyebrow">Personal dating coaching for men</span>Be confident.<br>Don't be creepy.<br><em>Now what?</em></h1>
+      <p class="bind-line">You've heard both. Go for it. Don't make anyone uncomfortable. So you pick one, and lose something either way.</p>
       <p class="tagline">Less performance. More connection.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book a free 20-min conversation</a>
@@ -382,84 +455,88 @@ footer a:hover{ text-decoration:underline; }
   </div>
 </header>
 
-<!-- ===================== RECOGNITION ===================== -->
+<!-- 2 THE BIND -->
 <section class="dark recog">
   <div class="wrap">
-    <p class="lead">You want to show someone you're interested, but something gets in the way.</p>
-    <p>Maybe you overthink, hold back, try too hard to impress or worry about making someone uncomfortable.</p>
-    <p>You end up being less clear, less spontaneous and less yourself than you'd like.</p>
-    <p class="note">That "something" is usually a part of you, trying to protect you:</p>
-    <div class="parts">
-      <div class="part"><h3>The Performer</h3><p>Funny, impressive, always on.</p></div>
-      <div class="part"><h3>The Careful One</h3><p>Never shows interest, just in case.</p></div>
-      <div class="part"><h3>The Critic</h3><p>Replays every sentence on the bike home.</p></div>
-      <div class="part"><h3>The Quiet One</h3><p>Pulls away right when it gets close.</p></div>
+    <p class="eyebrow">Who this is for</p>
+    <p class="lead">You know yourself pretty well. Then you're attracted to someone.</p>
+    <p>You're considerate. You've worked on yourself. You don't want to be the guy who makes someone uncomfortable. And somewhere between noticing you like someone and actually showing it, two voices start talking.</p>
+    <div class="bind-cols">
+      <div class="bind-col">
+        <h3 class="voice">"Be confident."</h3>
+        <p class="so">So you push, and start performing.</p>
+        <div class="part"><h3>The Performer</h3><p>Keeps the conversation going, has a good story ready, says the right things. You go home feeling the date went well, and that nobody actually met you.</p><p class="protects">Protects you because being liked felt safer than being known.</p></div>
+        <div class="part"><h3>The Critic</h3><p>Grades every move on the bike home. That joke was weird. You talked too much. It quietly decides whether you text again.</p><p class="protects">Protects you because if you judge yourself first, nobody else's judgement can hurt as much.</p></div>
+      </div>
+      <div class="bind-col">
+        <h3 class="voice">"Don't be creepy."</h3>
+        <p class="so">So you hold back, and disappear.</p>
+        <div class="part"><h3>The Careful One</h3><p>Checks every move for how it might land. Waits to be sure they're interested before showing anything. By the time it feels safe, the moment has passed.</p><p class="protects">Protects you because you never want to be the one who made someone uncomfortable.</p></div>
+        <div class="part"><h3>The Quiet One</h3><p>Goes still when it matters. You feel something and say nothing. People call you a good listener, and you wonder if they'd notice if you weren't there.</p><p class="protects">Protects you because not wanting things can feel safer than wanting them out loud.</p></div>
+      </div>
     </div>
-    <p>There are no bad parts. We don't get rid of them, we get to know them.</p>
-    <p><a href="/for-men/test/" style="color:var(--peach);font-weight:700">Not sure which one is yours? Take the 60-second test →</a></p>
-    <p class="answer">I help you find another way.</p>
+    <p>None of these sides of you are the problem. Each one learned to protect you for a good reason. They just weren't meant to run the whole date.</p>
+    <p class="test-cta"><a class="btn btn-peach" href="/for-men/test/">Which ones sound like you? Take the 60-second test</a></p>
   </div>
 </section>
 
-<!-- ===================== A DIFFERENT WAY ===================== -->
-<section class="way" style="background:#fff;">
+<!-- 3 THE WAY OUT -->
+<section class="way wayout" style="background:#fff;">
   <div class="wrap">
-    <h2>A different way of dating</h2>
-    <p class="intro">Confidence and care aren't opposites. You can express desire, take initiative and respect the other person's freedom at the same time.</p>
-    <div class="shifts">
-      <div class="shift">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#A84A72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a2 2 0 0 0-3-1z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/><path d="M9 9.5c1 0 1.5.6 1.5 1.5M15 9.5c-1 0-1.5.6-1.5 1.5"/></svg>
-        <div><h3>From overthinking to presence</h3><p>Understand your inner patterns and become more comfortable in uncertain situations.</p></div>
-      </div>
-      <div class="shift">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#A84A72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5A8.5 8.5 0 1 1 21 11.5z"/><path d="M12 15.5s-3.5-2-3.5-4.2A1.8 1.8 0 0 1 12 10a1.8 1.8 0 0 1 3.5 1.3c0 2.2-3.5 4.2-3.5 4.2z"/></svg>
-        <div><h3>From holding back to expressing yourself</h3><p>Learn to communicate interest, desire and boundaries clearly.</p></div>
-      </div>
-      <div class="shift">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#A84A72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 5.6a5 5 0 0 0-7.1 0L12 6.9l-1.3-1.3a5 5 0 0 0-7.1 7.1L12 21l8.4-8.3a5 5 0 0 0 0-7.1z"/><path d="M12 6.9 9 10a1.6 1.6 0 0 0 2.3 2.3l1.7-1.6 2.5 2.4"/></svg>
-        <div><h3>From performing to connecting</h3><p>Develop confidence that doesn't depend on impressing someone or getting a particular response.</p></div>
-      </div>
-    </div>
-    <p class="pull">Only when you can trust someone to say no can you fully trust their yes.</p>
+    <p class="eyebrow">You don't have to choose</p>
+    <h2>If they can trust you to hear their no, you can show your yes.</h2>
+    <p class="intro">Confidence and care aren't opposites. Care is what makes it safe to be direct. Directness is what makes your care believable. Coaching is where you practise both at once.</p>
+    <div class="duo"><span>Go for it</span><span class="and">and</span><span>leave them free</span></div>
   </div>
 </section>
 
-<!-- ===================== DATE AS YOURSELF (COACHING) ===================== -->
+<!-- 4 THE JOURNEY -->
 <section class="dark" id="coaching">
   <div class="wrap">
     <div class="offer-head">
       <p class="eyebrow">Personal dating coaching for men</p>
       <h2>Date as Yourself</h2>
-      <p class="sub">Stop overthinking. Start connecting.</p>
-      <p class="who">Who's actually going on your dates?<br><span class="ans">The overthinker?<br>The one who plays it cool?<br>The nice guy?<br>The one trying to impress?</span></p>
-      <p>Get access to all of you, and step out of being stuck in a narrow expression of who you are.</p>
+      <p class="sub">Get access to all of you, and step out of being stuck in a narrow expression of who you are.</p>
     </div>
     <div class="grid-2">
       <div class="box">
-        <h3>Together, we'll work on</h3>
-        <ul>
-          <li>Understanding what holds you back.</li>
-          <li>Communicating honestly without putting pressure on others.</li>
-          <li>Handling rejection and uncertainty.</li>
-        </ul>
-      </div>
-      <div class="box">
-        <h3>How it works</h3>
+        <h3>How to start</h3>
         <ol class="steps">
-          <li><strong>Spot who's driving.</strong> We look at one moment that keeps going wrong and who shows up in it. <span class="meta">Free, 20 min</span></li>
-          <li><strong>Meet the one who dates for you.</strong> Get to know that part: what it's afraid of and what it's trying to get for you. <span class="meta">First session, 45 min, 495 DKK</span></li>
-          <li><strong>Date with all of you.</strong> Practise letting that part sit beside you instead of behind the wheel, and take it onto real dates. <span class="meta">Packages on parts-work.dk</span></li>
+          <li><strong>Spot which voice is driving.</strong> We look at one moment that keeps going wrong and who shows up in it. <span class="meta">Free, 20 min</span></li>
+          <li><strong>Meet the one who dates for you.</strong> Get to know that side of you: what it's afraid of and what it's trying to get for you. <span class="meta">First session, 45 min, 495 DKK</span></li>
+          <li><strong>Date with all of you.</strong> Five sessions to bring confidence and care together, and take it onto real dates. <span class="meta">See the journey below</span></li>
         </ol>
       </div>
     </div>
-    <div class="practical">
-      <h2 class="practical-line">Experience dating as your full self.</h2>
-      <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Find out who's driving · free</a>
-      <p class="facts">1:1 with Philipp · Copenhagen or online · English, Danish or German<br>
-      Or <a href="https://cal.com/philippm/intro-session" target="_blank" rel="noopener">meet the one who dates for you</a> in a first session (45 min, 495 DKK). Packages and prices on <a href="https://parts-work.dk/#work" target="_blank" rel="noopener">parts-work.dk</a>.</p>
-      <p class="fine">This is coaching. We work on how you date and the choices you make, not therapy. I can't promise you a partner. I help you date in a way that lets you be more yourself.</p>
+    <div class="package" id="package">
+      <p class="eyebrow">The coaching journey</p>
+      <h3>Five sessions, three stages</h3>
+      <p class="pk-intro">What changes</p>
+      <ul class="pk-outcomes">
+        <li>Notice when you're in your head, and come back.<span>Into the conversation, into your body, into the person in front of you.</span></li>
+        <li>Show someone you're interested, clearly and kindly.<span>No games, no lines. Saying what's true, in a way that leaves them free to say no.</span></li>
+        <li>Feel less afraid of putting yourself out there.<span>A no stops being a verdict on you. It becomes information, and you can handle it.</span></li>
+        <li>Feel like yourself on a date.<span>Less performing, more being there.</span></li>
+      </ul>
+      <div class="stages">
+        <div class="stage"><p class="when">Session 1</p><h4>Settle</h4><p>We map which way you lean when you like someone, pushing or holding back, and what each side is protecting.</p></div>
+        <div class="stage"><p class="when">Sessions 2–4</p><h4>Excavate</h4><p>We work with real situations: the message you didn't send, the date that felt like a performance. You practise showing interest and hearing no, right there in the session.</p></div>
+        <div class="stage"><p class="when">Session 5</p><h4>Land</h4><p>We bring it into your actual dating life, so it doesn't stay in the coaching room.</p></div>
+      </div>
+      <dl class="pk-facts">
+        <div><dt>Sessions</dt><dd>5 × 75 min</dd></div>
+        <div><dt>Duration</dt><dd>3 months</dd></div>
+        <div><dt>Where</dt><dd>Copenhagen or online</dd></div>
+        <div><dt>Language</dt><dd>English, Danish or German</dd></div>
+      </dl>
+      <p class="between" style="margin-top:18px">Included: messaging support between sessions, practical exercises, and a parts log with journal prompts.</p>
+      <div class="pk-price">
+        <p class="price">4,500 DKK for all five<small>New Year price until 31 January (regular 5,600 DKK) · or 2 × 2,250 DKK · incl. VAT</small></p>
+        <a class="btn btn-primary" href="https://cal.com/philippm/core" target="_blank" rel="noopener">Book the five sessions</a>
+        <p class="credit">Not sure yet? Start with a <a href="https://cal.com/philippm/intro-session" target="_blank" rel="noopener" style="color:var(--peach)">first session</a> (45 min, 495 DKK). If you book a package within 13 days, the 495 DKK comes off.<br>Want less or more? There's also a 3-session and a 7-session package, and single sessions on a sliding scale. <a href="https://parts-work.dk/#work" target="_blank" rel="noopener" style="color:var(--peach)">All options</a></p>
+        <p class="credit" style="opacity:.8">This is coaching, not therapy. I can't promise you a partner. I help you date in a way that lets you be more yourself.</p>
+      </div>
     </div>
-
     <details class="compare">
       <summary>One to one, or in a group?<span class="plus" aria-hidden="true">+</span></summary>
       <table class="cmp">
@@ -467,9 +544,7 @@ footer a:hover{ text-decoration:underline; }
         <tbody>
           <tr><td>Personal and confidential</td><td>Shared experience</td></tr>
           <tr><td>Explore your own patterns</td><td>Learn through other men</td></tr>
-          <tr><td>Individual feedback</td><td>Practise together</td></tr>
-          <tr><td>Go at your own pace</td><td>Experiment in a group</td></tr>
-          <tr><td>Deeper personal exploration</td><td>More social and experiential</td></tr>
+          <tr><td>Go at your own pace</td><td>Practise together</td></tr>
           <tr><td><a href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book a free 20-min conversation</a></td><td>Next workshop: to be announced. <a href="/#newsletter">Get notified</a></td></tr>
         </tbody>
       </table>
@@ -477,26 +552,25 @@ footer a:hover{ text-decoration:underline; }
   </div>
 </section>
 
-
-<!-- ===================== TESTIMONIALS ===================== -->
-<section class="voices" id="voices">
+<!-- 5 PHILIPP + CLIENTS -->
+<section class="voices trust" id="about">
   <div class="wrap">
-    <p class="eyebrow">From past coaching clients</p>
-    <h2>What it's like to work with me</h2>
+    <div class="about-grid">
+      <img class="about-photo" src="/pictures/philipp-portrait.jpg" alt="Portrait of Philipp in a hand-dyed shirt and pearl necklace">
+      <div class="about-text">
+        <p class="eyebrow">Who's behind this</p>
+        <h2>Hi, I'm Philipp</h2>
+        <p>I facilitate consent workshops and Softer Dating events in Copenhagen, and I'm a certified coach (Coachuddannelsen, ICF Level 2). My work draws on parts-work, Nonviolent Communication, the Wheel of Consent and the body.</p>
+        <p>Consent work taught me that a clear no is what makes a yes worth anything. I don't think you need fixing. Some parts of you are working very hard, and they'd like a break.</p>
+        <p class="about-sign">Curious? Come as you are.</p>
+      </div>
+    </div>
+    <p class="eyebrow">What clients say</p>
     <div class="ts" data-slider aria-roledescription="carousel" aria-label="What past coaching clients say">
       <div class="ts-track">
-      <figure class="ts-slide">
-        <blockquote><p>Philipp has helped me get in touch with deep feelings of sadness and frustration, particularly related to the topic of love. I dated a lot but never found a good match… This time it is actually happening!</p></blockquote>
-        <figcaption><strong>Kathrin</strong> · Administrative coordinator</figcaption>
-      </figure>
-      <figure class="ts-slide">
-        <blockquote><p>Philipp really helped me to make sense of the mess that's usually going on in my head. His ability to listen empathically and to reflect back to me what I was saying made me feel heard and understood.</p></blockquote>
-        <figcaption><strong>Benjamin</strong> · Student</figcaption>
-      </figure>
-      <figure class="ts-slide">
-        <blockquote><p>Philipp is a natural talent at coaching. Very observant and skilled at gently nudging the conversation along the most beneficial path. A session never ends without actionable insights. Ever.</p></blockquote>
-        <figcaption><strong>Michael</strong> · Fundraiser</figcaption>
-      </figure>
+      <figure class="ts-slide"><blockquote><p>Philipp has helped me get in touch with deep feelings of sadness and frustration, particularly related to the topic of love. I dated a lot but never found a good match… This time it is actually happening!</p></blockquote><figcaption><strong>Kathrin</strong> · Administrative coordinator</figcaption></figure>
+      <figure class="ts-slide"><blockquote><p>Philipp really helped me to make sense of the mess that's usually going on in my head. His ability to listen empathically and to reflect back to me what I was saying made me feel heard and understood.</p></blockquote><figcaption><strong>Benjamin</strong> · Student</figcaption></figure>
+      <figure class="ts-slide"><blockquote><p>Philipp is a natural talent at coaching. Very observant and skilled at gently nudging the conversation along the most beneficial path. A session never ends without actionable insights. Ever.</p></blockquote><figcaption><strong>Michael</strong> · Fundraiser</figcaption></figure>
       </div>
       <div class="ts-controls">
         <button type="button" class="ts-prev" aria-label="Previous quote">←</button>
@@ -507,47 +581,22 @@ footer a:hover{ text-decoration:underline; }
   </div>
 </section>
 
-<!-- ===================== FAQ ===================== -->
+<!-- 6 FAQ -->
 <section class="faq" id="faq">
   <div class="wrap">
     <h2>Questions men ask before booking</h2>
-    <details>
-      <summary>What does a dating coach actually do?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>Not lines or tricks. We look at what happens in you when you like someone: the overthinking, the holding back, the trying to impress. Then we practise ways of showing interest that feel like you, and you take them into your actual dates.</p>
-    </details>
-    <details>
-      <summary>Is this pickup or "game"?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>No. Pickup is about getting a reaction. This is about being clear about what you want while respecting the other person's freedom, including their no.</p>
-    </details>
-    <details>
-      <summary>Is it coaching or therapy?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>Coaching. It's a learning space for your dating life as it is now, not treatment. If you're carrying something that needs a therapist, I'll tell you honestly and help you find the right support, so you can start there.</p>
-    </details>
-    <details>
-      <summary>Can we do it online?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>Yes. Sessions are in person in Copenhagen or online by video, in English, Danish or German.</p>
-    </details>
-    <details>
-      <summary>What does it cost?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>The first 20-minute conversation is free. A 45-minute first session is 495 DKK. Single sessions and packages are listed on <a href="https://parts-work.dk/#work" target="_blank" rel="noopener">parts-work.dk</a>.</p>
-    </details>
-  </div>
-</section>
-
-<!-- ===================== ABOUT ===================== -->
-<section id="about">
-  <div class="wrap about-grid">
-    <img class="about-photo" src="/pictures/philipp-portrait.jpg" alt="Portrait of Philipp in a hand-dyed shirt and pearl necklace">
-    <div class="about-text">
-      <p class="eyebrow">Who's behind this</p>
-      <h2>Hi, I'm Philipp</h2>
-      <p>I facilitate consent workshops and Softer Dating events in Copenhagen, and I'm a certified coach (Coachuddannelsen, ICF Level 2). My work draws on parts-work, Nonviolent Communication, the Wheel of Consent and the body.</p>
-      <p>I don't think you need fixing. Some parts of you are working very hard, and they'd like a break.</p>
-      <p class="about-sign">Curious? Come as you are.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book a free 20-min conversation</a>
-      </div>
-    </div>
+    <details><summary>Is this pickup or "game"?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>No. Pickup trains the "be confident" voice and ignores the other one. This is about being clear about what you want while respecting the other person's freedom, including their no.</p></details>
+    <details><summary>What does a dating coach actually do?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Not lines or tricks. We look at what happens in you when you like someone: the overthinking, the holding back, the trying to impress. Then we practise ways of showing interest that feel like you, and you take them into your actual dates.</p></details>
+    <details><summary>Is it coaching or therapy?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Coaching. It's a learning space for your dating life as it is now, not treatment. If you're carrying something that needs a therapist, I'll tell you honestly and help you find the right support, so you can start there.</p></details>
+    <details><summary>What does it cost?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>The first 20-minute conversation is free. The first session is 495 DKK for 45 minutes. The five-session journey is 5,600 DKK, or 4,500 DKK with the New Year price until 31 January. Single 60-minute sessions are 1,200–1,500 DKK on a sliding scale. If you book a package within 13 days of your first session, the 495 DKK comes off. All prices include VAT.</p></details>
+    <details><summary>How many sessions will I need?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>The journey is five sessions over about three months. If you want something lighter, there's a 3-session package over four weeks, or single sessions around a specific situation. We decide together after the first session.</p></details>
+    <details><summary>Can we do it online?<span class="plus" aria-hidden="true">+</span></summary>
+      <p>Yes. In person in Copenhagen or online by video, in English, Danish or German.</p></details>
   </div>
 </section>
 
@@ -560,7 +609,8 @@ footer a:hover{ text-decoration:underline; }
       <a href="https://www.instagram.com/softer_dating/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.facebook.com/profile.php?id=61587041900164" target="_blank" rel="noopener">Facebook</a>
       <a href="mailto:hello@softerdating.dk">hello@softerdating.dk</a>
-      <a href="https://parts-work.dk" target="_blank" rel="noopener">1:1 coaching with Philipp →</a>
+      <a href="#package">1:1 coaching with Philipp →</a>
+      <a href="https://parts-work.dk" target="_blank" rel="noopener">parts-work.dk</a>
       <a href="/da/for-maend/" hreflang="da" lang="da">Dansk version</a>
     </div>
     <a class="btn btn-primary" href="/#events">Join the next evening</a>
