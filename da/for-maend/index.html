@@ -11,7 +11,7 @@
 <link rel="icon" href="/icons/icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="theme-color" content="#F9F2F3">
-<meta name="description" content="Datingcoaching for mænd i København og online med Philipp. Lær at vise interesse uden at overtænke eller præstere. Start med en gratis samtale på 20 minutter.">
+<meta name="description" content="Datingcoaching for mænd i København og online med Philipp. Lær at være selvsikker og en, andre føler sig trygge sammen med. Start med en gratis samtale på 20 minutter.">
 <link rel="canonical" href="https://www.softerdating.dk/da/for-maend/">
 <link rel="alternate" hreflang="en" href="https://www.softerdating.dk/for-men/">
 <link rel="alternate" hreflang="da" href="https://www.softerdating.dk/da/for-maend/">
@@ -40,515 +40,133 @@
     "name": "Philipp Mitterhofer",
     "jobTitle": "Coach",
     "url": "https://parts-work.dk",
-    "sameAs": [
-      "https://parts-work.dk",
-      "https://www.softerdating.dk/"
-    ]
+    "sameAs": ["https://parts-work.dk", "https://www.softerdating.dk/"]
   },
-  "areaServed": {
-    "@type": "City",
-    "name": "København"
-  },
+  "areaServed": { "@type": "City", "name": "København" },
   "offers": [
-    {
-      "@type": "Offer",
-      "name": "Gratis samtale på 20 minutter",
-      "price": "0",
-      "priceCurrency": "DKK",
-      "url": "https://cal.com/philippm/coaching20"
-    },
-    {
-      "@type": "Offer",
-      "name": "Første session på 45 minutter",
-      "price": "495",
-      "priceCurrency": "DKK",
-      "url": "https://cal.com/philippm/intro-session"
-    }
+    { "@type": "Offer", "name": "Gratis samtale på 20 minutter", "price": "0", "priceCurrency": "DKK", "url": "https://cal.com/philippm/coaching20" },
+    { "@type": "Offer", "name": "Første session på 45 minutter", "price": "495", "priceCurrency": "DKK", "url": "https://cal.com/philippm/intro-session" },
+    { "@type": "Offer", "name": "Date som dig selv: fem sessioner á 75 minutter over tre måneder", "price": "5600", "priceCurrency": "DKK", "url": "https://cal.com/philippm/core" }
   ]
 }
 </script>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "da",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Hvad laver en datingcoach egentlig?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ikke replikker eller tricks. Vi ser på, hvad der sker i dig, når du kan lide nogen: overtænkningen, tilbageholdenheden, forsøget på at imponere. Så øver vi måder at vise interesse på, der føles som dig, og du tager dem med ud på dine egne dates."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Er det scoretricks eller pickup?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nej. Pickup handler om at få en reaktion. Det her handler om at være tydelig om, hvad du vil, og samtidig respektere den andens frihed, også deres nej."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Er det coaching eller terapi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Coaching. Det er et læringsrum for dit datingliv, som det er nu, ikke behandling. Hvis du bærer på noget, der kræver en terapeut, siger jeg det ærligt og hjælper dig med at finde den rette hjælp, så du kan starte der."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Kan vi mødes online?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ja. Sessionerne foregår fysisk i København eller online over video, på dansk, engelsk eller tysk."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Hvad koster det?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Den første samtale på 20 minutter er gratis. En første session på 45 minutter koster 495 kr. Enkeltsessioner og forløb står på parts-work.dk."
-      }
-    }
-  ]
-}
-</script>
-
-<!-- ===================== FONTS ===================== -->
+<!-- ===================== FONTS + STYLES ===================== -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-
-<style>
-/* Same fonts and tokens as the homepage (index.html). Change colours there and here together. */
-@font-face{
-  font-family:'TAN Vivre Libre';
-  src:url('/fonts/TAN-VIVRE-LIBRE-Regular.otf') format('opentype');
-  font-weight:400; font-style:normal; font-display:swap;
-}
-:root{
-  --petal:   #F9F2F3;
-  --blush:   #F1E2E7;
-  --ink:     #43273B;
-  --ink-soft:#7A5F70;
-  --rose:    #C26A8D;
-  --rose-deep:#A84A72;
-  --peach:   #F2C5A6;
-  --lilac:   #CDB8DC;
-  --card:    #FFFFFF;
-  --raised:  #573A4F;   /* cards on the dark ink bands */
-  --line-dk: #6A4D61;   /* lines on the dark ink bands */
-  --on-dark: #E9D9E2;   /* body text on the dark ink bands */
-  --radius:  26px;
-  --display: 'TAN Vivre Libre', 'Young Serif', Georgia, serif;
-  --body:    'Karla', 'Helvetica Neue', sans-serif;
-}
-*{ box-sizing:border-box; margin:0; padding:0; }
-html{ scroll-behavior:smooth; }
-body{ font-family:var(--body); background:var(--petal); color:var(--ink); line-height:1.65; font-size:17px; -webkit-font-smoothing:antialiased; }
-h1,h2,h3{ font-family:var(--display); font-weight:400; line-height:1.15; }
-h1{ font-size:clamp(2.6rem, 7vw, 4.6rem); letter-spacing:-0.01em; line-height:1.05; }
-h2{ font-size:clamp(1.8rem, 4.2vw, 2.6rem); margin-bottom:0.5em; }
-h3{ font-size:1.35rem; }
-p{ color:var(--ink-soft); }
-a{ color:var(--rose-deep); }
-strong{ color:var(--ink); }
-.wrap{ max-width:1040px; margin:0 auto; padding:0 24px; }
-section{ padding:88px 0; }
-.eyebrow{ font-size:0.78rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--rose-deep); margin-bottom:14px; }
-.dark{ background:var(--ink); }
-.dark h2, .dark h3{ color:#fff; }
-.dark p, .dark li{ color:var(--on-dark); }
-.dark .eyebrow{ color:var(--peach); }
-
-/* FAQ */
-.faq{ background:#fff; }
-.faq .wrap{ max-width:820px; }
-.faq details{ border-top:1px solid var(--blush); padding:20px 0; }
-.faq details:last-of-type{ border-bottom:1px solid var(--blush); }
-.faq summary{ cursor:pointer; list-style:none; font-family:var(--display); font-size:1.3rem; color:var(--ink); display:flex; justify-content:space-between; gap:16px; align-items:center; }
-.faq summary::-webkit-details-marker{ display:none; }
-.faq summary .plus{ color:var(--rose-deep); font-family:var(--body); font-size:1.8rem; line-height:1; transition:transform .2s; }
-.faq details[open] .plus{ transform:rotate(45deg); }
-.faq details p{ margin-top:12px; }
-
-/* NAV (same as homepage) */
-nav{ position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--petal) 88%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid color-mix(in srgb, var(--ink) 8%, transparent); }
-.nav-inner{ display:flex; align-items:center; justify-content:space-between; padding:14px 24px; max-width:1040px; margin:0 auto; }
-.logo{ font-family:var(--display); font-size:1.15rem; color:var(--ink); text-decoration:none; display:flex; align-items:center; gap:9px; white-space:nowrap; }
-.logo-dot{ width:13px; height:13px; border-radius:50%; background:radial-gradient(circle at 35% 35%, var(--peach), var(--rose)); animation:breathe-dot 8s ease-in-out infinite; }
-@keyframes breathe-dot{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.25); } }
-.nav-links{ display:flex; gap:26px; align-items:center; }
-.nav-links a{ text-decoration:none; color:var(--ink-soft); font-weight:500; font-size:0.95rem; }
-.nav-links a:hover{ color:var(--ink); }
-.nav-links a.current{ color:var(--rose-deep); font-weight:700; }
-.nav-links a.cta{ color:#fff; white-space:nowrap; }
-.lang-switch{ font-size:0.85rem; letter-spacing:0.05em; }
-@media (max-width:680px){ .nav-links a:not(.cta):not(.lang-switch){ display:none; } }
-.menu-btn{ display:none; width:44px; height:44px; margin-left:-6px; border:0; background:transparent; color:var(--ink); cursor:pointer; border-radius:50%; align-items:center; justify-content:center; }
-.menu-btn span, .menu-btn span::before, .menu-btn span::after{ display:block; width:20px; height:2px; background:currentColor; border-radius:2px; position:relative; transition:transform .2s ease, background .2s ease; }
-.menu-btn span::before, .menu-btn span::after{ content:""; position:absolute; left:0; }
-.menu-btn span::before{ top:-6px; } .menu-btn span::after{ top:6px; }
-nav.open .menu-btn span{ background:transparent; }
-nav.open .menu-btn span::before{ transform:translateY(6px) rotate(45deg); }
-nav.open .menu-btn span::after{ transform:translateY(-6px) rotate(-45deg); }
-.mobile-menu{ display:none; }
-@media (max-width:680px){
-  .menu-btn{ display:inline-flex; }
-  .nav-links a.lang-switch{ display:none; }
-  .mobile-menu a.lang-switch{ font-family:var(--body); font-size:1rem; letter-spacing:0; color:var(--ink-soft); }
-  nav.open .mobile-menu{ display:flex; flex-direction:column; padding:6px 24px 18px; border-top:1px solid color-mix(in srgb, var(--ink) 8%, transparent); }
-  .mobile-menu a{ display:block; padding:12px 0; font-family:var(--display); font-size:1.25rem; color:var(--ink); text-decoration:none; border-bottom:1px solid color-mix(in srgb, var(--ink) 6%, transparent); }
-  .mobile-menu a:last-child{ border-bottom:0; }
-  .mobile-menu a.current{ color:var(--rose-deep); }
-}
-@media (max-width:420px){ .nav-links{ gap:12px; } .nav-links a.cta{ padding:10px 16px !important; } .cta-long{ display:none; } }
-.hero h1 .h1-eyebrow{ display:block; font-family:var(--body); font-size:0.78rem; line-height:1.4; font-style:normal; }
-@media (prefers-reduced-motion: reduce){ .logo-dot{ animation:none; } html{ scroll-behavior:auto; } }
-
-/* BUTTONS */
-.btn{ display:inline-block; text-decoration:none; font-weight:700; padding:14px 30px; border-radius:999px; font-size:1rem; transition:transform .25s ease; text-align:center; }
-.btn-primary{ background:var(--rose-deep); color:#fff; box-shadow:0 8px 24px color-mix(in srgb, var(--rose-deep) 30%, transparent); }
-.btn-primary:hover{ transform:translateY(-2px); }
-.btn-ghost{ color:var(--ink); border:1.5px solid color-mix(in srgb, var(--ink) 25%, transparent); }
-.btn-ghost:hover{ border-color:var(--ink); }
-.btn:focus-visible, a:focus-visible, summary:focus-visible{ outline:3px solid var(--lilac); outline-offset:3px; }
-.actions{ display:flex; gap:14px; flex-wrap:wrap; }
-
-/* HERO */
-.hero{ padding:0; overflow:hidden; }
-.hero .wrap{ display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:32px; align-items:end; }
-.hero-text{ padding:96px 0 88px; }
-.hero h1 em{ font-style:italic; color:var(--rose-deep); }
-.hero .tagline{ font-family:var(--display); font-size:clamp(1.3rem, 3vw, 1.7rem); color:var(--ink); margin:22px 0 34px; }
-.hero-photo{ width:100%; height:560px; object-fit:cover; object-position:center top; display:block; }
-@media (max-width:820px){
-  .hero .wrap{ grid-template-columns:minmax(0,1fr); gap:0; }
-  .hero-text{ padding:64px 0 32px; }
-  .hero-photo{ height:420px; width:auto; max-width:100%; margin:0 auto; }
-}
-
-/* RECOGNITION */
-.recog .wrap{ max-width:820px; }
-.recog .lead{ font-family:var(--display); font-size:clamp(1.5rem, 3.4vw, 2.1rem); line-height:1.25; color:#fff; margin-bottom:22px; }
-.recog p + p{ margin-top:14px; font-size:1.1rem; }
-.recog .note{ color:var(--peach); margin-top:30px; }
-.parts{ display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; margin:14px 0 16px; }
-@media (max-width:820px){ .parts{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
-.part{ background:var(--raised); border-radius:18px; padding:18px 20px; }
-.part h3{ font-size:1.15rem; margin-bottom:4px; }
-.part p{ font-size:0.92rem; margin:0 !important; }
-.recog .answer{ font-family:var(--display); font-style:italic; font-size:clamp(1.5rem, 3.4vw, 2.1rem); color:var(--peach); margin-top:30px; }
-
-/* DIFFERENT WAY */
-.way .intro{ max-width:720px; font-size:1.15rem; }
-.shifts{ background:var(--card); border-radius:var(--radius); padding:8px 36px; margin-top:36px; box-shadow:0 10px 36px color-mix(in srgb, var(--ink) 6%, transparent); }
-.shift{ display:flex; gap:22px; align-items:flex-start; padding:26px 0; border-bottom:1px solid color-mix(in srgb, var(--ink) 8%, transparent); }
-.shift:last-child{ border-bottom:none; }
-.shift svg{ flex-shrink:0; margin-top:2px; }
-.shift h3{ margin-bottom:4px; }
-@media (max-width:560px){ .shifts{ padding:4px 22px; } .shift{ gap:16px; } }
-.pull{ font-family:var(--display); font-size:clamp(1.3rem, 3vw, 1.7rem); color:var(--rose-deep); margin-top:40px; max-width:760px; line-height:1.3; }
-
-/* OFFER */
-.offer-head{ max-width:760px; }
-.offer-head h2{ font-size:clamp(2.2rem, 5.5vw, 3.4rem); margin-bottom:0.2em; }
-.offer-head .sub{ font-family:var(--display); font-style:italic; font-size:1.6rem; color:var(--peach); margin-bottom:14px; }
-.grid-2{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px; margin-top:36px; }
-@media (max-width:740px){ .grid-2{ grid-template-columns:minmax(0,1fr); } }
-.box{ background:var(--raised); border-radius:var(--radius); padding:32px; }
-.box h3{ margin-bottom:14px; }
-.box ul, .box ol{ padding-left:22px; display:grid; gap:10px; }
-#coaching .grid-2{ grid-template-columns:minmax(0,1fr); }
-#coaching .grid-2 > .box:first-child{ order:2; padding:clamp(28px, 5vw, 44px); background:color-mix(in srgb, var(--rose) 22%, var(--raised)); }
-#coaching .grid-2 > .box:first-child h3{ font-size:clamp(1.6rem, 3.4vw, 2.1rem); margin-bottom:22px; }
-#coaching .grid-2 > .box:first-child ul{ list-style:none; counter-reset:work; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px 36px; padding-left:0; }
-@media (max-width:740px){ #coaching .grid-2 > .box:first-child ul{ grid-template-columns:minmax(0,1fr); } }
-#coaching .grid-2 > .box:first-child li{ list-style:none; counter-increment:work; padding:22px 24px 24px; border-radius:20px; background:color-mix(in srgb, var(--ink) 35%, transparent); font-family:var(--display); font-size:clamp(1.15rem, 2.2vw, 1.35rem); line-height:1.3; color:#fff; }
-#coaching .grid-2 > .box:first-child li::before{ content:counter(work, decimal-leading-zero); display:block; font-family:var(--display); font-style:italic; font-size:clamp(2rem, 4vw, 2.6rem); line-height:1; color:var(--peach); margin-bottom:14px; }
-.practical{ background:var(--petal); border-radius:var(--radius); padding:clamp(44px, 8vw, 88px) clamp(24px, 6vw, 72px); margin-top:20px; text-align:center; }
-.practical .practical-line{ color:var(--ink); font-size:clamp(1.9rem, 4.5vw, 3.2rem); line-height:1.2; margin:0 0 36px; }
-@media (max-width:600px){ .practical .practical-line br{ display:none; } }
-.practical .btn{ font-weight:500; letter-spacing:.02em; font-size:1.1rem; padding:18px 38px; }
-.practical .facts{ color:var(--ink-soft); margin-top:26px; line-height:1.8; }
-.practical .facts a{ color:var(--rose-deep); }
-.offer-head .who{ font-family:var(--display); font-size:clamp(1.1rem, 2.4vw, 1.35rem); line-height:1.35; color:#fff; margin-bottom:14px; }
-.offer-head .who .ans{ color:color-mix(in srgb, var(--rose) 40%, #fff); }
-.steps li{ margin-bottom:12px; }
-.steps strong{ color:var(--peach); font-weight:500; }
-.steps .meta{ display:block; font-size:0.85rem; opacity:0.75; margin-top:2px; }
-#coaching .grid-2 > .box:last-child{ padding:clamp(28px, 5vw, 44px); }
-#coaching .grid-2 > .box:last-child h3{ font-size:clamp(1.6rem, 3.4vw, 2.1rem); margin-bottom:22px; }
-#coaching .steps{ list-style:none; padding-left:0; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px 36px; counter-reset:step; }
-@media (max-width:740px){ #coaching .steps{ grid-template-columns:minmax(0,1fr); } }
-#coaching .steps li{ counter-increment:step; margin-bottom:0; padding:22px 24px 24px; border-radius:20px; background:color-mix(in srgb, var(--ink) 35%, transparent); }
-#coaching .steps li::before{ content:counter(step, decimal-leading-zero); display:block; font-family:var(--display); font-style:italic; font-size:clamp(2rem, 4vw, 2.6rem); line-height:1; color:var(--peach); margin-bottom:14px; }
-#coaching .steps strong{ display:block; font-family:var(--display); font-size:clamp(1.15rem, 2.2vw, 1.35rem); line-height:1.3; color:#fff; margin-bottom:8px; }
-#coaching .steps .meta{ margin-top:12px; }
-.practical .fine{ color:var(--ink-soft); font-size:0.88rem; max-width:500px; margin:22px auto 0; }
-
-/* COMPARISON (collapsed by default) */
-.compare{ border-top:1px solid var(--line-dk); margin-top:36px; padding-top:24px; }
-.compare summary{ cursor:pointer; list-style:none; font-family:var(--display); font-size:1.5rem; color:#fff; display:flex; justify-content:space-between; align-items:center; gap:16px; }
-.compare summary::-webkit-details-marker{ display:none; }
-.compare .plus{ color:var(--peach); font-family:var(--body); font-size:2rem; line-height:1; transition:transform .2s; display:inline-block; }
-.compare[open] .plus{ transform:rotate(45deg); }
-.cmp{ width:100%; margin-top:18px; border-collapse:separate; border-spacing:0; overflow:clip; border-radius:20px; background:var(--raised); }
-.cmp th{ text-align:left; padding:16px 24px; color:var(--peach); font-family:var(--display); font-weight:400; font-size:1.2rem; border-bottom:1px solid var(--line-dk); width:50%; }
-.cmp td{ padding:13px 24px; color:var(--on-dark); border-bottom:1px solid var(--line-dk); vertical-align:top; }
-.cmp th + th, .cmp td + td{ border-left:1px solid var(--line-dk); }
-.cmp tbody tr:last-child td{ border-bottom:none; padding-top:18px; padding-bottom:20px; }
-.cmp a{ color:var(--peach); font-weight:700; }
-@media (max-width:560px){ .cmp th, .cmp td{ padding:12px 14px; font-size:0.92rem; } }
-
-/* ABOUT */
-.about-grid{ display:grid; grid-template-columns:340px minmax(0,1fr); gap:56px; align-items:center; }
-@media (max-width:740px){ .about-grid{ grid-template-columns:minmax(0,1fr); gap:28px; } }
-.about-photo{ width:100%; max-width:340px; aspect-ratio:4/5; object-fit:cover; object-position:center 30%; margin:0 auto; display:block;
-  border-radius:46% 54% 52% 48% / 54% 46% 54% 46%; box-shadow:0 14px 44px color-mix(in srgb, var(--ink) 14%, transparent); }
-.about-text p + p{ margin-top:14px; }
-.about-sign{ font-family:var(--display); font-size:1.3rem; color:var(--rose-deep); margin:20px 0; }
-
-/* FOOTER (same as homepage) */
-footer{ padding:70px 0 50px; text-align:center; background:var(--ink); color:#E9D9E2; }
-footer .logo{ color:#fff; justify-content:center; margin-bottom:18px; font-size:1.4rem; }
-footer p{ color:#C9AFC0; font-size:0.95rem; }
-footer a{ color:var(--peach); text-decoration:none; }
-footer a:hover{ text-decoration:underline; }
-.footer-links{ display:flex; gap:24px; justify-content:center; margin:22px 0 30px; flex-wrap:wrap; }
-.tiny{ font-size:0.8rem; opacity:0.7; margin-top:26px; }
-
-.ts{ max-width:46rem; }
-.ts-track{ display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
-.ts-track::-webkit-scrollbar{ display:none; }
-.ts-slide{ flex:0 0 100%; scroll-snap-align:start; margin:0; padding:0 2px; }
-.ts-slide blockquote{ margin:0; }
-.ts-slide blockquote p{ margin:0 0 1rem; }
-.ts-slide blockquote p::before{ content:"“"; }
-.ts-slide blockquote p::after{ content:"”"; }
-.ts-slide figcaption{ font-size:0.92rem; }
-.ts-controls{ display:flex; align-items:center; gap:14px; margin-top:22px; }
-.ts-controls > button{ width:42px; height:42px; border-radius:50%; background:transparent; cursor:pointer; font-size:1.1rem; line-height:1; }
-.ts-dots{ display:flex; gap:8px; }
-.ts-dots button{ width:9px; height:9px; padding:0; border:0; border-radius:50%; cursor:pointer; opacity:0.3; }
-.ts-dots button[aria-current="true"]{ opacity:1; transform:scale(1.25); }
-@media (prefers-reduced-motion: reduce){ .ts-track{ scroll-behavior:auto; } }
-
-.voices{ background:var(--petal); padding:72px 0; }
-.voices .ts{ max-width:760px; }
-.voices .ts-slide blockquote p{ font-family:var(--display); font-size:clamp(1.25rem, 2.8vw, 1.6rem); line-height:1.35; color:var(--ink); }
-.voices .ts-slide blockquote p::before, .voices .ts-slide blockquote p::after{ color:var(--rose); }
-.voices .ts-slide figcaption{ color:var(--ink-soft); }
-.voices .ts-slide figcaption strong{ color:var(--rose-deep); }
-.voices .ts-controls > button{ border:1.5px solid color-mix(in srgb, var(--ink) 25%, transparent); color:var(--ink); }
-.voices .ts-controls > button:hover{ border-color:var(--ink); }
-.voices .ts-dots button{ background:var(--rose-deep); }
-</style>
+<link rel="stylesheet" href="/for-men/men.css">
 </head>
 <body>
 
-<!-- ===================== NAV ===================== -->
 <nav>
   <div class="nav-inner">
     <a class="logo" href="/da/"><span class="logo-dot"></span>Softer Dating</a>
     <div class="nav-links">
       <a href="/da/#why">Hvorfor</a>
       <a href="/da/#events">Events</a>
-      <a href="/da/#faq">FAQ</a>
+      <a href="/da/for-maend/saadan-foregaar-det/">Sådan foregår det</a>
       <a class="current" href="/da/for-maend/" aria-current="page">Coaching for mænd</a>
       <a class="lang-switch" href="/for-men/" hreflang="en" lang="en" title="English version">EN</a>
-      <a class="btn btn-primary cta" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener" style="padding:10px 22px;">Gratis <span class="cta-long">20-min </span>samtale</a>
+      <a class="btn btn-primary cta" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Gratis <span class="cta-long">20-min </span>samtale</a>
       <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
     </div>
   </div>
 </nav>
 
-<!-- ===================== HERO ===================== -->
+<!-- 1 HERO -->
 <header class="hero" id="top">
   <div class="wrap">
     <div class="hero-text">
-      <h1><span class="eyebrow h1-eyebrow">Personlig datingcoaching for mænd</span>Vær selvsikker.<br>Uden at være creepy.<br><em>Men hvordan?</em></h1>
+      <h1><span class="eyebrow h1-eyebrow">Datingcoaching for mænd · København &amp; online</span>Vær selvsikker.<br>Uden at være creepy.<br><em>Men hvordan?</em></h1>
+      <p class="lede">Lær at være selvsikker og en, andre føler sig trygge sammen med, uden at holde dig tilbage.</p>
       <p class="tagline">Mindre præstation. Mere nærvær.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book en gratis samtale på 20 minutter</a>
-        <a class="btn btn-ghost" href="#coaching">Sådan foregår det</a>
+        <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book en gratis samtale på 20 min</a>
+        <a class="btn btn-ghost" href="https://cal.com/philippm/intro-session" target="_blank" rel="noopener">Book en første session · 495 kr.</a>
       </div>
+      <p class="small">Vil du snakke først? Tag den gratis samtale. Klar til at gå i gang? Book en første session på 45 min, og de 495 kr. trækkes fra, hvis du fortsætter.</p>
     </div>
-    <img class="hero-photo" src="/pictures/philipp-cutout.webp" alt="Philipp smiler med armene over kors" width="380" height="560">
+    <img class="hero-photo" src="/pictures/philipp-cutout.webp" alt="Philipp smiler med armene over kors" width="400" height="560">
   </div>
 </header>
 
-<!-- ===================== RECOGNITION ===================== -->
-<section class="dark recog">
+<!-- 2 DU BEHØVER IKKE VÆLGE -->
+<section class="choose">
   <div class="wrap">
-    <p class="lead">Du vil gerne vise, at du er interesseret, men noget kommer i vejen.</p>
-    <p>Måske overtænker du, holder dig tilbage, prøver for hårdt at imponere eller er bange for at gøre den anden utilpas.</p>
-    <p>Så ender du med at være mindre tydelig, mindre spontan og mindre dig selv, end du gerne ville.</p>
-    <p class="note">Det "noget" er som regel en del af dig, der prøver at passe på dig:</p>
-    <div class="parts">
-      <div class="part"><h3>Performeren</h3><p>Sjov, imponerende, altid på.</p></div>
-      <div class="part"><h3>Den Forsigtige</h3><p>Viser aldrig interesse, for en sikkerheds skyld.</p></div>
-      <div class="part"><h3>Kritikeren</h3><p>Genspiller hver eneste sætning på cyklen hjem.</p></div>
-      <div class="part"><h3>Den Stille</h3><p>Trækker sig, lige når det bliver tæt.</p></div>
-    </div>
-    <p>Der findes ingen "bad parts". Når du tager dem seriøst og lærer dem at kende kan du lære en masse og ændre adfærd.</p>
-    <p><a href="/da/for-maend/test/" style="color:var(--peach);font-weight:700">Ved du ikke, hvilken der er din? Tag testen på 60 sekunder →</a></p>
-    <p class="answer">Jeg hjælper dig med at finde en anden vej.</p>
+    <p class="eyebrow">Du behøver ikke vælge</p>
+    <h2>Hvis de kan stole på, at du kan høre deres nej, kan du vise dit ja.</h2>
+    <p>Selvtillid og omsorg er ikke hinandens modsætninger. Omsorg gør det trygt at være direkte, og direkthed gør din omsorg troværdig. I coachingen øver du begge dele på én gang.</p>
   </div>
 </section>
 
-<!-- ===================== A DIFFERENT WAY ===================== -->
-<section class="way" style="background:#fff;">
+<!-- 3 TILBUDDET -->
+<section class="offer" id="coaching">
   <div class="wrap">
-    <h2>En anden måde at date på</h2>
-    <p class="intro">Selvtillid og omsorg er ikke hinandens modsætninger. Du kan udtrykke lyst, tage initiativ og samtidig respektere den andens grænser.</p>
-    <div class="shifts">
-      <div class="shift">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#A84A72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a2 2 0 0 0-3-1z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/><path d="M9 9.5c1 0 1.5.6 1.5 1.5M15 9.5c-1 0-1.5.6-1.5 1.5"/></svg>
-        <div><h3>Fra overtænkning til nærvær</h3><p>Forstå dine indre mønstre, og bliv mere tryg i usikre situationer.</p></div>
-      </div>
-      <div class="shift">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#A84A72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5A8.5 8.5 0 1 1 21 11.5z"/><path d="M12 15.5s-3.5-2-3.5-4.2A1.8 1.8 0 0 1 12 10a1.8 1.8 0 0 1 3.5 1.3c0 2.2-3.5 4.2-3.5 4.2z"/></svg>
-        <div><h3>Fra at holde dig tilbage til at udtrykke dig</h3><p>Lær at sige tydeligt, hvad du er interesseret i, hvad du har lyst til, og hvor dine grænser går.</p></div>
-      </div>
-      <div class="shift">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#A84A72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 5.6a5 5 0 0 0-7.1 0L12 6.9l-1.3-1.3a5 5 0 0 0-7.1 7.1L12 21l8.4-8.3a5 5 0 0 0 0-7.1z"/><path d="M12 6.9 9 10a1.6 1.6 0 0 0 2.3 2.3l1.7-1.6 2.5 2.4"/></svg>
-        <div><h3>Fra at præstere til at mødes</h3><p>Byg en selvtillid, der ikke afhænger af at imponere nogen eller af at få et bestemt svar.</p></div>
-      </div>
-    </div>
-    <p class="pull">Først når du kan stole på, at nogen siger nej, kan du for alvor stole på deres ja.</p>
-  </div>
-</section>
-
-<!-- ===================== DATE AS YOURSELF (COACHING) ===================== -->
-<section class="dark" id="coaching">
-  <div class="wrap">
-    <div class="offer-head">
-      <p class="eyebrow">Personlig datingcoaching for mænd</p>
+    <div>
+      <p class="eyebrow">Tilbuddet</p>
       <h2>Date som dig selv</h2>
-      <p class="sub">Stop med at overtænke. Tag kontakt.</p>
-      <p class="who">Hvem går egentlig på dine dates?<br><span class="ans">Den, der overtænker?<br>Den, der spiller cool?<br>Den søde fyr?<br>Den, der prøver at imponere?</span></p>
-      <p>Få adgang til hele dig, og kom ud af at sidde fast i en snæver udgave af, hvem du er.</p>
-    </div>
-    <div class="grid-2">
-      <div class="box">
-        <h3>Sammen arbejder vi med</h3>
-        <ul>
-          <li>At forstå, hvad der holder dig tilbage.</li>
-          <li>At kommunikere ærligt uden at lægge pres på den anden.</li>
-          <li>At håndtere afvisning og usikkerhed.</li>
-        </ul>
-      </div>
-      <div class="box">
-        <h3>Sådan foregår det</h3>
-        <ol class="steps">
-          <li><strong>Se, hvem der styrer.</strong> Vi kigger på ét øjeblik, der bliver ved med at gå skævt, og hvem der dukker op i det. <span class="meta">Gratis, 20 min</span></li>
-          <li><strong>Mød den, der dater for dig.</strong> Lær den del at kende: hvad den er bange for, og hvad den prøver at give dig. <span class="meta">Første session, 45 min, 495 kr.</span></li>
-          <li><strong>Date med hele dig.</strong> Øv dig i at lade den del sidde ved siden af dig i stedet for bag rattet, og tag det med ud på rigtige dates. <span class="meta">Forløb på parts-work.dk</span></li>
-        </ol>
+      <p class="intro">Fem sessioner én til én over tre måneder. Vi ser på, hvad der sker i dig, når du kan lide nogen, og du øver dig i at vise interesse på en måde, der føles som dig.</p>
+      <p class="where">København eller online · dansk, engelsk eller tysk</p>
+      <div class="method">
+        <p class="eyebrow">Metoden</p>
+        <p>Når du kan lide nogen, slår forskellige dele af dig til. Nogle presser på, andre trækker sig. Vi lærer dem at kende, så de ikke længere styrer daten, og du kan møde op som dig selv.</p>
+        <p class="ask">Hvilken af dem styrer dine dates?</p>
+        <a class="btn btn-primary" href="/da/for-maend/test/">Tag testen på 60 sekunder</a>
       </div>
     </div>
-    <div class="practical">
-      <h2 class="practical-line">Oplev at date som hele dig.</h2>
-      <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Find ud af, hvem der styrer · gratis</a>
-      <p class="facts">1:1 med Philipp · København eller online · dansk, engelsk eller tysk<br>
-      Eller <a href="https://cal.com/philippm/intro-session" target="_blank" rel="noopener">mød den, der dater for dig</a>, i en første session (45 min, 495 kr.). Forløb og priser på <a href="https://parts-work.dk/#work" target="_blank" rel="noopener">parts-work.dk</a>.</p>
-      <p class="fine">Det her er coaching. Vi arbejder med din datingadfærd og de valg, du træffer — ikke behandling. Jeg lover dig ikke en kæreste. Jeg hjælper dig med at date på en måde, hvor du kan være dig selv.</p>
+    <div class="card" id="package">
+      <p class="lead">Gennem det her arbejde begynder du måske at føle dig mere…</p>
+      <ul>
+        <li><b>Jordforbundet:</b> ude af hovedet og tilbage i kroppen.</li>
+        <li><b>Klar:</b> du ved, hvad du vil, og du står ved det.</li>
+        <li><b>Selvsikker:</b> du viser interesse tydeligt og venligt.</li>
+        <li><b>Tryg at være sammen med:</b> du kan tage imod et nej med ro, og det kan andre mærke.</li>
+        <li><b>Hel:</b> du møder op som hele dig, ikke kun de dele, der præsterer.</li>
+      </ul>
+      <div class="price"><b>4.500 kr.</b><span>Nytårspris til 31. januar · derefter 5.600 kr. · inkl. moms</span></div>
+      <div class="actions"><a class="btn btn-primary" href="https://cal.com/philippm/core" target="_blank" rel="noopener">Book de fem sessioner</a></div>
+      <p class="small">Ikke helt klar? <a href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Start med en gratis samtale</a></p>
     </div>
-
-    <details class="compare">
-      <summary>Én til én eller i en gruppe?<span class="plus" aria-hidden="true">+</span></summary>
-      <table class="cmp">
-        <thead><tr><th scope="col">Individuel coaching</th><th scope="col">Gruppeworkshops</th></tr></thead>
-        <tbody>
-          <tr><td>Personligt og fortroligt</td><td>Fælles oplevelse</td></tr>
-          <tr><td>Udforsk dine egne mønstre</td><td>Lær gennem andre mænd</td></tr>
-          <tr><td>Personlig feedback</td><td>Øv sammen</td></tr>
-          <tr><td>I dit eget tempo</td><td>Eksperimentér i en gruppe</td></tr>
-          <tr><td>Dybere personlig udforskning</td><td>Mere socialt og erfaringsbaseret</td></tr>
-          <tr><td><a href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book en gratis samtale på 20 minutter</a></td><td>Næste workshop: kommer snart. <a href="/da/#newsletter">Få besked</a></td></tr>
-        </tbody>
-      </table>
-    </details>
   </div>
 </section>
 
+<!-- 4 SÅDAN FOREGÅR DET -->
+<section class="wrap teaser">
+  <a class="box" href="/da/for-maend/saadan-foregaar-det/">
+    <div>
+      <p class="eyebrow">Stadig i tvivl?</p>
+      <h2>Hvad handler det her egentlig om?</h2>
+      <p>De stemmer, der ofte styrer dine dates, hvad der sker i de fem sessioner, alle priser og de spørgsmål, andre mænd stiller. I et enkelt sprog.</p>
+      <div class="chips"><span>Stemmerne, der dater for dig</span><span>De fem sessioner</span><span>Priser og muligheder</span><span>FAQ</span></div>
+    </div>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+</section>
 
-<!-- ===================== TESTIMONIALS ===================== -->
-<section class="voices" id="voices">
+<!-- 5 OM PHILIPP -->
+<section class="wrap about" id="about">
+  <img class="about-photo" src="/pictures/philipp-portrait.jpg" alt="Portræt af Philipp i en håndfarvet skjorte og perlehalskæde" loading="lazy">
+  <div>
+    <h2>Hej, jeg hedder Philipp.</h2>
+    <p>Jeg holder Softer Dating-aftener og consent-workshops i København, og jeg er certificeret coach. Det her er ikke pickup, og det er ikke terapi. Det er et roligt rum, hvor du finder ud af, hvordan du vil møde op.</p>
+  </div>
+</section>
+
+<!-- 6 CITAT -->
+<section class="quote">
   <div class="wrap">
-    <p class="eyebrow">Fra tidligere coachingklienter</p>
-    <h2>Sådan er det at arbejde med mig</h2>
-    <div class="ts" data-slider aria-roledescription="carousel" aria-label="Det siger tidligere coachingklienter">
-      <div class="ts-track">
-      <figure class="ts-slide">
-        <blockquote><p>Philipp has helped me get in touch with deep feelings of sadness and frustration, particularly related to the topic of love. I dated a lot but never found a good match… This time it is actually happening!</p></blockquote>
-        <figcaption><strong>Kathrin</strong> · Administrativ koordinator</figcaption>
-      </figure>
-      <figure class="ts-slide">
-        <blockquote><p>Philipp really helped me to make sense of the mess that's usually going on in my head. His ability to listen empathically and to reflect back to me what I was saying made me feel heard and understood.</p></blockquote>
-        <figcaption><strong>Benjamin</strong> · Studerende</figcaption>
-      </figure>
-      <figure class="ts-slide">
-        <blockquote><p>Philipp is a natural talent at coaching. Very observant and skilled at gently nudging the conversation along the most beneficial path. A session never ends without actionable insights. Ever.</p></blockquote>
-        <figcaption><strong>Michael</strong> · Fundraiser</figcaption>
-      </figure>
-      </div>
-      <div class="ts-controls">
-        <button type="button" class="ts-prev" aria-label="Forrige citat">←</button>
-        <div class="ts-dots"></div>
-        <button type="button" class="ts-next" aria-label="Næste citat">→</button>
-      </div>
-    </div>
+    <blockquote lang="en">“Philipp really helped me to make sense of the mess that's usually going on in my head. I felt heard and understood.”</blockquote>
+    <p class="who">Benjamin · Studerende</p>
   </div>
 </section>
 
-<!-- ===================== FAQ ===================== -->
-<section class="faq" id="faq">
-  <div class="wrap">
-    <h2>Det spørger mænd om, før de booker</h2>
-    <details>
-      <summary>Hvad laver en datingcoach egentlig?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>Ikke replikker eller tricks. Vi ser på, hvad der sker i dig, når du kan lide nogen: overtænkningen, tilbageholdenheden, forsøget på at imponere. Så øver vi måder at vise interesse på, der føles som dig, og du tager dem med ud på dine egne dates.</p>
-    </details>
-    <details>
-      <summary>Er det scoretricks eller pickup?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>Nej. Pickup handler om at få en reaktion. Det her handler om at være tydelig om, hvad du vil, og samtidig respektere den andens frihed, også deres nej.</p>
-    </details>
-    <details>
-      <summary>Er det coaching eller terapi?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>Coaching. Det er et læringsrum for dit datingliv, som det er nu, ikke behandling. Hvis du bærer på noget, der kræver en terapeut, siger jeg det ærligt og hjælper dig med at finde den rette hjælp, så du kan starte der.</p>
-    </details>
-    <details>
-      <summary>Kan vi mødes online?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>Ja. Sessionerne foregår fysisk i København eller online over video, på dansk, engelsk eller tysk.</p>
-    </details>
-    <details>
-      <summary>Hvad koster det?<span class="plus" aria-hidden="true">+</span></summary>
-      <p>Den første samtale på 20 minutter er gratis. En første session på 45 minutter koster 495 kr. Enkeltsessioner og forløb står på <a href="https://parts-work.dk/#work" target="_blank" rel="noopener">parts-work.dk</a>.</p>
-    </details>
-  </div>
-</section>
-
-<!-- ===================== ABOUT ===================== -->
-<section id="about">
-  <div class="wrap about-grid">
-    <img class="about-photo" src="/pictures/philipp-portrait.jpg" alt="Portræt af Philipp i en håndfarvet skjorte og perlehalskæde">
-    <div class="about-text">
-      <p class="eyebrow">Hvem står bag</p>
-      <h2>Hej, jeg hedder Philipp</h2>
-      <p>Jeg faciliterer consent-workshops og Softer Dating-events i København, og jeg er certificeret coach (Coachuddannelsen, ICF Level 2). Mit arbejde bygger på parts-work, Ikkevoldelig Kommunikation (NVC), Wheel of Consent og kroppen.</p>
-      <p>Jeg tror ikke, du skal fikses. Nogle dele af dig arbejder meget hårdt, og de kunne godt bruge en pause.</p>
-      <p class="about-sign">Nysgerrig? Kom som du er.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book en gratis samtale på 20 minutter</a>
-      </div>
-    </div>
-  </div>
+<!-- 7 AFSLUTNING -->
+<section class="wrap close">
+  <h2>Ikke sikker endnu?</h2>
+  <p class="say">Det er det, den gratis samtale er til. Tyve minutter, ingen forpligtelser, og bagefter ved du, om det passer.</p>
+  <a class="btn btn-primary" href="https://cal.com/philippm/coaching20" target="_blank" rel="noopener">Book en gratis samtale på 20 min</a>
+  <p class="small"><a href="/da/for-maend/saadan-foregaar-det/">Alle detaljer, priser og FAQ</a></p>
 </section>
 
 <!-- ===================== FOOTER ===================== -->
@@ -560,68 +178,14 @@ footer a:hover{ text-decoration:underline; }
       <a href="https://www.instagram.com/softer_dating/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.facebook.com/profile.php?id=61587041900164" target="_blank" rel="noopener">Facebook</a>
       <a href="mailto:hello@softerdating.dk">hello@softerdating.dk</a>
-      <a href="https://parts-work.dk" target="_blank" rel="noopener">1:1-coaching med Philipp →</a>
+      <a href="/da/for-maend/saadan-foregaar-det/">Sådan foregår coachingen →</a>
+      <a href="https://parts-work.dk" target="_blank" rel="noopener">parts-work.dk</a>
       <a href="/for-men/" hreflang="en" lang="en">English version</a>
     </div>
     <a class="btn btn-primary" href="/da/#events">Kom med til næste aften</a>
     <p class="tiny">© <span id="year"></span> Softer Dating · With soft love, Philipp</p>
   </div>
 </footer>
-<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-<script>
-{
-  const nav = document.querySelector('nav'), btn = nav && nav.querySelector('.menu-btn');
-  if (btn) {
-    const menu = document.createElement('div');
-    menu.className = 'mobile-menu'; menu.id = 'mobile-menu';
-    nav.append(menu);
-    const close = () => { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
-    btn.addEventListener('click', () => {
-      menu.replaceChildren(...[...nav.querySelectorAll('.nav-links a:not(.cta)')]
-        .filter(a => !a.hidden).map(a => { const c = a.cloneNode(true); c.removeAttribute('id'); if (a.classList.contains('lang-switch')) c.textContent = a.title || a.textContent; return c; }));
-      const open = nav.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    menu.addEventListener('click', e => { if (e.target.closest('a')) close(); });
-    addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-  }
-}
-</script>
-
-<script>
-/* Testimonial slider: one quote at a time, switched by the reader. No autoplay. */
-document.querySelectorAll('[data-slider]').forEach(function (root) {
-  var track = root.querySelector('.ts-track');
-  var slides = Array.prototype.slice.call(track.children);
-  var dots = root.querySelector('.ts-dots');
-  var prev = root.querySelector('.ts-prev'), next = root.querySelector('.ts-next');
-  var current = 0;
-  slides.forEach(function (s, i) {
-    var b = document.createElement('button');
-    b.type = 'button';
-    b.setAttribute('aria-label', 'Vis citat ' + (i + 1) + ' af ' + slides.length);
-    b.addEventListener('click', function () { go(i); });
-    dots.appendChild(b);
-  });
-  function go(i) {
-    i = (i + slides.length) % slides.length;
-    track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' });
-    mark(i);
-  }
-  function mark(i) {
-    current = i;
-    Array.prototype.forEach.call(dots.children, function (d, j) { d.setAttribute('aria-current', j === i ? 'true' : 'false'); });
-    slides.forEach(function (s, j) { s.setAttribute('aria-hidden', j === i ? 'false' : 'true'); });
-  }
-  prev.addEventListener('click', function () { go(current - 1); });
-  next.addEventListener('click', function () { go(current + 1); });
-  var t;
-  track.addEventListener('scroll', function () {
-    clearTimeout(t);
-    t = setTimeout(function () { mark(Math.round(track.scrollLeft / track.clientWidth)); }, 80);
-  });
-  mark(0);
-});
-</script>
+<script src="/for-men/men.js"></script>
 </body>
 </html>
